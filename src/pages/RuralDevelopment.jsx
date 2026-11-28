@@ -74,7 +74,7 @@ export default function RuralDevelopment() {
             <p className="text-base sm:text-lg text-charcoal-700 leading-relaxed">
               {isTelugu
                 ? 'వ్యక్తిగత సహాయంతో పాటు మొత్తం గ్రామీణ ఆవాసాలలో జీవన ప్రమాణాలు మెరుగుపడాలనే లక్ష్యంతో మేము పనిచేస్తున్నాము. గ్రామ పంచాయతీలు, యువజన సంఘాల సమన్వయంతో మౌలిక వసతులు, స్వచ్ఛ తాగునీరు, పారిశుధ్య కార్యక్రమాలను చేపడుతున్నాము.'
-                : 'Sustainable transformation requires strengthening the community ecosystem. Vennela Development Society works hand-in-hand with village Gram Panchayats, youth clubs, and farmer groups to improve clean water access, hygiene, and environmental well-being.'}
+                : 'Sustainable transformation requires strengthening the community ecosystem. Vennela Rural & Urban Development Society, Adoni works hand-in-hand with village Gram Panchayats, youth clubs, and farmer groups to improve clean water access, hygiene, and environmental well-being.'}
             </p>
 
             <div className="space-y-3 pt-2">

@@ -51,7 +51,7 @@ export default function ElderlyCare() {
             <div className="rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/3] relative">
               <img
                 src="/assets/images/real/program-elderly-care.jpg"
-                alt="Loving elderly care and pension support at Vennela Development Society in Andhra Pradesh"
+                alt="Loving elderly care and pension support at Vennela Rural & Urban Development Society, Adoni in Andhra Pradesh"
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
@@ -73,7 +73,7 @@ export default function ElderlyCare() {
             <p className="text-base sm:text-lg text-charcoal-700 leading-relaxed">
               {isTelugu
                 ? 'కుటుంబ సభ్యుల నిరాదరణకు గురై లేదా ఆధారము లేక నిస్సహాయ స్థితిలో ఉన్న గ్రామీణ వృద్ధులను చేరదీసి, వారికి సురక్షితమైన నీడను కల్పించడమే మా వృద్ధాశ్రమం యొక్క ప్రధాన లక్ష్యం. ఇక్కడ వారు ఒంటరివారు కాదు; ఒకే ఆత్మీయ కుటుంబం.'
-                : 'Aging without financial support or family care is a painful reality for many rural elders. Vennela Development Society’s Old Age Home provides an unconditional haven where every senior citizen receives loving care, nutritious dietary meals, routine doctor checkups, and genuine emotional companionship.'}
+                : 'Aging without financial support or family care is a painful reality for many rural elders. Vennela Rural & Urban Development Society, Adoni’s Old Age Home provides an unconditional haven where every senior citizen receives loving care, nutritious dietary meals, routine doctor checkups, and genuine emotional companionship.'}
             </p>
 
             <div className="space-y-3 pt-2">

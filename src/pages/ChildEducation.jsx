@@ -72,7 +72,7 @@ export default function ChildEducation() {
             <p className="text-base sm:text-lg text-charcoal-700 leading-relaxed">
               {isTelugu
                 ? 'ఆర్థిక స్తోమత లేక రోజువారీ కూలీలకు వెళ్లే తల్లిదండ్రుల పిల్లలు ప్రాథమిక దశలోనే బడి మానేసే ప్రమాదం ఉంది. వెన్నెలా డెవలప్‌మెంట్ సొసైటీ ద్వారా మేము ప్రతి గ్రామంలో ప్రత్యేక అధ్యయన కేంద్రాలను నిర్వహిస్తూ, బాలబాలికలందరికీ సంపూర్ణ విద్యా సామగ్రిని అందజేస్తున్నాము.'
-                : 'In rural hamlets across Andhra Pradesh, children of daily-wage agricultural laborers face enormous challenges staying in school. Vennela Development Society steps in with holistic learning support, textbooks, school bags, and after-school evening study coaching.'}
+                : 'In rural hamlets across Andhra Pradesh, children of daily-wage agricultural laborers face enormous challenges staying in school. Vennela Rural & Urban Development Society, Adoni steps in with holistic learning support, textbooks, school bags, and after-school evening study coaching.'}
             </p>
 
             <div className="space-y-3 pt-2">
@@ -186,7 +186,7 @@ export default function ChildEducation() {
           <p className="text-sm text-charcoal-600 leading-relaxed">
             {isTelugu
               ? 'వెన్నెలా డెవలప్‌మెంట్ సొసైటీ ప్రతి చిన్నారి గౌరవానికి అత్యున్నత ప్రాధాన్యత ఇస్తుంది. బాలల హక్కుల పరిరక్షణ చట్టాల ప్రకారం పిల్లల వ్యక్తిగత వివరాలను, సున్నితమైన సమాచారాన్ని బహిరంగపరచము. అన్ని ఫోటోలు మరియు విజయ గాథలు తల్లిదండ్రుల స్వచ్ఛంద అనుమతితోనే తీసుకోబడ్డాయి.'
-              : 'Vennela Development Society strictly complies with child protection guidelines. We do not exploit or publicly expose vulnerable children\'s private records. All classroom photography is published with verified parental and community consent.'}
+              : 'Vennela Rural & Urban Development Society, Adoni strictly complies with child protection guidelines. We do not exploit or publicly expose vulnerable children\'s private records. All classroom photography is published with verified parental and community consent.'}
           </p>
         </div>
 

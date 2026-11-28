@@ -63,7 +63,7 @@ export default function Contact() {
         <div className="absolute inset-0 opacity-25">
           <img
             src="/assets/images/real/subpage-hero-court-arch.jpg"
-            alt="Contact and Volunteer with Vennela Development Society"
+            alt="Contact and Volunteer with Vennela Rural & Urban Development Society, Adoni"
             className="w-full h-full object-cover"
           />
         </div>
@@ -121,7 +121,7 @@ export default function Contact() {
                     <span className="font-bold text-forest-950 block text-xs uppercase tracking-wider">
                       {t('contact_page.email_label')}
                     </span>
-                    <a href="mailto:contact@vennelasociety.com" className="text-forest-900 font-semibold hover:text-gold-600 transition-colors">
+                    <a href="mailto:1979.rani@gmail.com" className="text-forest-900 font-semibold hover:text-gold-600 transition-colors">
                       {t('contact_page.email_value')}
                     </a>
                   </div>
@@ -156,7 +156,7 @@ export default function Contact() {
               <div className="relative aspect-[16/10] overflow-hidden">
                 <img
                   src="/assets/images/real/volunteer-community-survey.jpg"
-                  alt="Vennela Development Society dedicated volunteers in community action"
+                  alt="Vennela Rural & Urban Development Society, Adoni dedicated volunteers in community action"
                   className="w-full h-full object-cover"
                   loading="lazy"
                 />

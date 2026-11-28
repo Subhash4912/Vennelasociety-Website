@@ -316,13 +316,13 @@ export default function Header() {
             <Link
               to="/"
               className="flex items-center gap-1.5 sm:gap-2.5 xl:gap-2.5 2xl:gap-3 group shrink-0 focus:outline-none"
-              aria-label="Vennela Development Society Home"
+              aria-label="Vennela Rural & Urban Development Society, Adoni Home"
             >
               {/* Official Circular Emblem */}
               <div className="w-10 h-10 sm:w-12 sm:h-12 xl:w-12 xl:h-12 2xl:w-15 2xl:h-15 rounded-full bg-white p-0.5 border-2 border-gold-400 shadow-md group-hover:scale-105 transition-transform flex items-center justify-center shrink-0 overflow-hidden">
                 <img
                   src="/assets/images/logo/vennela-logo.webp"
-                  alt="Vennela Development Society Official Emblem"
+                  alt="Vennela Rural & Urban Development Society, Adoni Official Emblem"
                   className="w-full h-full object-contain drop-shadow-sm"
                 />
               </div>
@@ -332,18 +332,18 @@ export default function Header() {
 
               {/* Typography */}
               <div className="flex flex-col text-left shrink-0">
-                <div className="flex items-baseline gap-1 2xl:gap-1.5 flex-nowrap">
-                  <span className={`text-xs xs:text-sm sm:text-base xl:text-[16px] 2xl:text-[20px] font-extrabold tracking-tight text-[#0c3624] group-hover:text-forest-800 transition-colors leading-tight ${isTelugu ? 'font-telugu' : 'font-display'}`}>
+                <div className="flex flex-col sm:flex-row sm:items-baseline sm:gap-1.5 leading-none">
+                  <span className={`text-[11px] xs:text-xs sm:text-sm xl:text-[15px] 2xl:text-[18px] font-extrabold tracking-tight text-[#0c3624] group-hover:text-forest-800 transition-colors leading-tight ${isTelugu ? 'font-telugu' : 'font-display'}`}>
                     {t('header.brand_line1')}
                   </span>
-                  <span className={`text-xs xs:text-sm sm:text-base xl:text-[16px] 2xl:text-[20px] font-extrabold tracking-tight text-[#e5a93c] leading-tight ${isTelugu ? 'font-telugu' : 'font-display'}`}>
+                  <span className={`text-[10.5px] xs:text-[11.5px] sm:text-sm xl:text-[15px] 2xl:text-[18px] font-extrabold tracking-tight text-[#e5a93c] leading-tight ${isTelugu ? 'font-telugu' : 'font-display'}`}>
                     {t('header.brand_line2')}
                   </span>
                 </div>
 
                 {/* Tagline with Golden Curved Swoosh */}
                 <div className="relative mt-0.5">
-                  <span className="text-[8px] xs:text-[9px] sm:text-[9.5px] xl:text-[9.5px] 2xl:text-[11px] font-medium italic text-[#0c3624] tracking-wide block truncate max-w-[145px] xs:max-w-none">
+                  <span className="text-[8px] xs:text-[8.5px] sm:text-[9.5px] xl:text-[9.5px] 2xl:text-[11px] font-medium italic text-[#0c3624] tracking-wide block truncate max-w-[170px] xs:max-w-none">
                     {t('header.brand_tagline')}
                   </span>
                   {/* Subtle golden curved swoosh underneath */}
@@ -683,23 +683,23 @@ export default function Header() {
                 <div className="w-10 h-10 rounded-full bg-white p-0.5 border-2 border-gold-400 overflow-hidden shrink-0 flex items-center justify-center shadow-md">
                   <img
                     src="/assets/images/logo/vennela-logo.webp"
-                    alt="Vennela Society Emblem"
+                    alt="Vennela Rural & Urban Development Society, Adoni Emblem"
                     className="w-full h-full object-contain"
                   />
                 </div>
                 <div className="flex flex-col text-left">
-                  <div className="flex items-baseline gap-1">
-                    <span className={`text-sm sm:text-base font-bold text-white leading-tight ${isTelugu ? 'font-telugu' : 'font-display'}`}>
+                  <div className="flex flex-col leading-tight">
+                    <span className={`text-xs font-bold text-white leading-tight ${isTelugu ? 'font-telugu' : 'font-display'}`}>
                       {t('header.brand_line1')}
                     </span>
-                    <span className="text-sm sm:text-base font-bold text-gold-400 leading-tight">
+                    <span className="text-[11px] font-bold text-gold-400 leading-tight">
                       {t('header.brand_line2')}
                     </span>
                   </div>
                   <div className="flex items-center gap-1.5 mt-0.5">
-                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gold-400/20 border border-gold-400/40 text-[9.5px] font-bold text-gold-300">
+                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gold-400/20 border border-gold-400/40 text-[9px] font-bold text-gold-300">
                       <MapPin className="w-2.5 h-2.5 text-gold-400 shrink-0" />
-                      <span>{isTelugu ? 'ఆంధ్రప్రదేశ్, భారతదేశం' : 'Andhra Pradesh, India'}</span>
+                      <span>{isTelugu ? 'ఆదోని, ఆంధ్రప్రదేశ్' : 'Adoni, Andhra Pradesh'}</span>
                     </span>
                   </div>
                 </div>

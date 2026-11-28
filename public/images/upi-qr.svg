@@ -15,8 +15,8 @@
   <path d="M45 28 C40 36 33 42 33 50 C38 52 42 50 45 47 C48 50 52 52 57 50 C57 42 50 36 45 28 Z" fill="#174B38"/>
   <circle cx="45" cy="38" r="3" fill="#ffffff"/>
   
-  <text x="80" y="38" font-family="'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="16" fill="#F7F3E9">Vennela Development Society</text>
-  <text x="80" y="56" font-family="'Noto Sans Telugu', sans-serif" font-weight="500" font-size="12" fill="#D6A84B">వెన్నెలా డెవలప్‌మెంట్ సొసైటీ</text>
+  <text x="80" y="38" font-family="'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="14" fill="#F7F3E9">Vennela Rural &amp; Urban Dev Society, Adoni</text>
+  <text x="80" y="56" font-family="'Noto Sans Telugu', sans-serif" font-weight="500" font-size="11" fill="#D6A84B">వెన్నెల రూరల్ &amp; అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని</text>
   <text x="80" y="72" font-family="'Segoe UI', Roboto, sans-serif" font-size="10" fill="#DCE9DE">Official NGO Donation QR Code</text>
 
   <!-- QR Frame Outer -->

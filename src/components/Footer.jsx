@@ -34,7 +34,7 @@ export default function Footer() {
               <div className="w-16 h-16 sm:w-18 sm:h-18 rounded-full bg-white p-1 border-2 border-gold-400 shadow-lg flex items-center justify-center shrink-0 overflow-hidden">
                 <img
                   src="/assets/images/logo/vennela-logo.webp"
-                  alt="Vennela Development Society Emblem"
+                  alt="Vennela Rural & Urban Development Society, Adoni Emblem"
                   className="w-full h-full object-contain"
                 />
               </div>
@@ -45,7 +45,7 @@ export default function Footer() {
                 <div className="flex items-center gap-2 mt-1.5">
                   <span className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-gold-400/20 border border-gold-400/40 text-xs font-bold text-gold-300">
                     <MapPin className="w-3.5 h-3.5 text-gold-400 shrink-0" />
-                    <span>{isTelugu ? 'ఆంధ్రప్రదేశ్, భారతదేశం' : 'Andhra Pradesh, India'}</span>
+                    <span>{isTelugu ? 'ఆదోని, ఆంధ్రప్రదేశ్, భారతదేశం' : 'Adoni, Andhra Pradesh, India'}</span>
                   </span>
                 </div>
               </div>
@@ -76,11 +76,11 @@ export default function Footer() {
                 </a>
 
                 <a
-                  href="mailto:contact@vennelasociety.com"
+                  href="mailto:1979.rani@gmail.com"
                   className="flex items-center gap-2.5 hover:text-gold-300 transition-colors group"
                 >
                   <Mail className="w-4 h-4 text-gold-400 shrink-0 group-hover:scale-110 transition-transform" />
-                  <span className="truncate">contact@vennelasociety.com</span>
+                  <span className="truncate">1979.rani@gmail.com</span>
                 </a>
 
                 <div className="flex items-start gap-2.5">
@@ -95,7 +95,7 @@ export default function Footer() {
           <div className="pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-forest-300 text-center md:text-left">
             <div className="space-y-1">
               <p>
-                © {CURRENT_YEAR} {isTelugu ? 'వెన్నెలా డెవలప్‌మెంట్ సొసైటీ. సర్వహక్కులు ప్రత్యేకించబడినవి.' : 'Vennela Development Society. All Rights Reserved.'}
+                © {CURRENT_YEAR} {isTelugu ? 'వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని. సర్వహక్కులు ప్రత్యేకించబడినవి.' : 'Vennela Rural & Urban Development Society, Adoni. All Rights Reserved.'}
               </p>
               <p className="text-[11.5px] text-forest-300/90 flex items-center justify-center md:justify-start gap-1 flex-wrap">
                 <span>{isTelugu ? 'రూపకల్పన & నిర్వహణ: ' : 'Developed by '}</span>

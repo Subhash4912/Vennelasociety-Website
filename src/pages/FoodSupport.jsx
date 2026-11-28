@@ -71,7 +71,7 @@ export default function FoodSupport() {
             <p className="text-base sm:text-lg text-charcoal-700 leading-relaxed">
               {isTelugu
                 ? 'గ్రామీణ ప్రాంతాల్లో వృద్ధులు, వికలాంగులు మరియు పని దొరకని రోజువారీ కూలీల కుటుంబాలు పోషకాహార లోపంతో బాధపడుతున్నారు. వెన్నెలా డెవలప్‌మెంట్ సొసైటీ ద్వారా మేము ప్రతిరోజూ స్వచ్ఛమైన, వేడి భోజనాన్ని అందించడంతో పాటు, నెలకు సరిపడా బియ్యం, పప్పుల నిత్యావసర సరుకుల కిట్లను పంపిణీ చేస్తున్నాము.'
-                : 'In rural hamlets, frail elders and daily wage families frequently face food insecurity. Vennela Development Society bridges this critical gap through hygienic community kitchens, daily hot meal drives, and monthly staple grocery kits delivered right to their doorsteps.'}
+                : 'In rural hamlets, frail elders and daily wage families frequently face food insecurity. Vennela Rural & Urban Development Society, Adoni bridges this critical gap through hygienic community kitchens, daily hot meal drives, and monthly staple grocery kits delivered right to their doorsteps.'}
             </p>
 
             <div className="space-y-3 pt-2">

@@ -22,7 +22,7 @@ export default function About() {
         <div className="absolute inset-0 opacity-20">
           <img
             src="/assets/images/real/subpage-hero-court-arch.jpg"
-            alt="Vennela Development Society grassroots field action"
+            alt="Vennela Rural & Urban Development Society, Adoni grassroots field action"
             className="w-full h-full object-cover"
           />
         </div>
@@ -223,7 +223,7 @@ export default function About() {
           <p className="text-sm text-forest-200 leading-relaxed max-w-3xl mx-auto">
             {isTelugu
               ? 'వెన్నెలా డెవలప్‌మెంట్ సొసైటీ ఆంధ్రప్రదేశ్‌లో నిరుపేదల సంక్షేమం కోసం 100% పారదర్శకతతో పనిచేస్తుంది. ప్రతి కార్యక్రమం సమాజ శ్రేయస్సే లక్ష్యంగా క్షేత్రస్థాయిలో కొనసాగుతుంది.'
-              : 'Vennela Development Society operates with 100% grassroots transparency and dedication to empowering communities across Andhra Pradesh. Every initiative is guided by compassion, dignity, and real ground impact.'}
+              : 'Vennela Rural & Urban Development Society, Adoni operates with 100% grassroots transparency and dedication to empowering communities across Andhra Pradesh. Every initiative is guided by compassion, dignity, and real ground impact.'}
           </p>
           <div className="pt-2">
             <Link

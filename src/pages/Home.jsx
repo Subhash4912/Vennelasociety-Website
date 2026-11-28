@@ -778,7 +778,7 @@ export default function Home() {
                     <SafeImage
                       src="/assets/images/logo/vennela-founder.jpeg"
                       fallback="/assets/images/real/vennela-founder.jpeg"
-                      alt="Smt. Vennela, Founder of Vennela Development Society & Best Leadership Awardee"
+                      alt="Smt. Vennela, Founder of Vennela Rural & Urban Development Society, Adoni & Best Leadership Awardee"
                       className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700 filter brightness-[1.10] contrast-[1.03]"
                       loading="lazy"
                     />

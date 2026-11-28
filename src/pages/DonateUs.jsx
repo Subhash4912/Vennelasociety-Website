@@ -26,8 +26,8 @@ export default function DonateUs() {
 
   const whatsappMessage = encodeURIComponent(
     isTelugu
-      ? 'నమస్కారం వెన్నెలా డెవలప్‌మెంట్ సొసైటీ, నేను మీ సేవా కార్యక్రమాల కోసం విరాళం అందించాను. అధికారిక రసీదు కొరకు నా లావాదేవీ వివరాలు జత చేస్తున్నాను.'
-      : 'Hello Vennela Development Society, I have made a donation towards your social welfare programs. Please find my transaction details attached for the official receipt.'
+      ? 'నమస్కారం వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని, నేను మీ సేవా కార్యక్రమాల కోసం విరాళం అందించాను. అధికారిక రసీదు కొరకు నా లావాదేవీ వివరాలు జత చేస్తున్నాను.'
+      : 'Hello Vennela Rural & Urban Development Society, Adoni, I have made a donation towards your social welfare programs. Please find my transaction details attached for the official receipt.'
   );
 
   return (
@@ -37,7 +37,7 @@ export default function DonateUs() {
         <div className="absolute inset-0 opacity-25">
           <img
             src="/assets/images/real/subpage-hero-court-arch.jpg"
-            alt="Support Vennela Development Society"
+            alt="Support Vennela Rural & Urban Development Society, Adoni"
             className="w-full h-full object-cover"
           />
         </div>
@@ -93,7 +93,7 @@ export default function DonateUs() {
               <div className="p-4 bg-cream-50 rounded-2xl border-2 border-forest-100 flex flex-col items-center justify-center shadow-inner">
                 <img
                   src="/images/upi-qr.svg"
-                  alt="Official UPI QR Code - Vennela Development Society"
+                  alt="Official UPI QR Code - Vennela Rural & Urban Development Society, Adoni"
                   className="w-64 sm:w-72 h-auto rounded-xl shadow-md"
                   loading="lazy"
                 />

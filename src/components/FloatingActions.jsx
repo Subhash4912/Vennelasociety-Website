@@ -41,11 +41,11 @@ export default function FloatingActions() {
       >
         {/* Floating WhatsApp Button */}
         <a
-          href="https://wa.me/919703644225?text=Hello%20Vennela%20Development%20Society,%20I%20would%20like%20to%20know%20more%20about%20your%20social%20initiatives."
+          href="https://wa.me/919703644225?text=Hello%20Vennela%20Rural%20%26%20Urban%20Development%20Society,%20Adoni,%20I%20would%20like%20to%20know%20more%20about%20your%20social%20initiatives."
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-2 px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white shadow-xl shadow-emerald-950/25 hover:shadow-2xl hover:scale-105 active:scale-95 transition-all group border border-white/20"
-          aria-label="Chat with Vennela Development Society on WhatsApp"
+          aria-label="Chat with Vennela Rural & Urban Development Society, Adoni on WhatsApp"
           title="WhatsApp Helpline: +91 97036 44225"
         >
           <svg className="w-4 h-4 sm:w-5 sm:h-5 fill-current shrink-0" viewBox="0 0 24 24">
