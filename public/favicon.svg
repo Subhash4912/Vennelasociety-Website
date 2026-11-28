@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="vdsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#174B38" />
+      <stop offset="100%" stop-color="#0f2c21" />
+    </linearGradient>
+    <linearGradient id="vdsGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE196" />
+      <stop offset="100%" stop-color="#D6A84B" />
+    </linearGradient>
+  </defs>
+  <!-- Background Shield/Circle -->
+  <circle cx="32" cy="32" r="30" fill="url(#vdsBg)" stroke="#D6A84B" stroke-width="2" />
+  
+  <!-- Vennela (Moonlight Crescent) -->
+  <path d="M38 12 A18 18 0 1 0 50 38 A15 15 0 1 1 38 12 Z" fill="url(#vdsGold)" opacity="0.95"/>
+  
+  <!-- Supportive Hands & Sprouting Leaf Motif -->
+  <path d="M22 45 C22 36 30 33 32 25 C34 33 42 36 42 45 C38 48 26 48 22 45 Z" fill="#DCE9DE" opacity="0.9" />
+  <circle cx="32" cy="23" r="3" fill="#D6A84B" />
+  
+  <!-- Gentle Heart of Hope -->
+  <path d="M32 37 C30 33 26 33 26 36 C26 39 32 43 32 43 C32 43 38 39 38 36 C38 33 34 33 32 37 Z" fill="#174B38" />
+</svg>

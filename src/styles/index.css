@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-950: #0a1e16;
+  --color-forest-900: #0f2c21;
+  --color-forest-800: #174b38;
+  --color-forest-700: #1d5f47;
+  --color-forest-600: #25785a;
+  --color-forest-500: #2f946f;
+  --color-forest-400: #49ab86;
+  --color-forest-300: #76c5a5;
+  --color-forest-200: #addeca;
+  --color-forest-100: #d6eee4;
+  --color-forest-50: #eef7f3;
+
+  --color-cream-50: #fdfbf7;
+  --color-cream-100: #f7f3e9;
+  --color-cream-200: #ebe4d2;
+  --color-cream-300: #ded2b7;
+  --color-cream-400: #cfbf9b;
+
+  --color-gold-50: #fdfbf3;
+  --color-gold-100: #f9f3e0;
+  --color-gold-400: #e4bc5e;
+  --color-gold-500: #d6a84b;
+  --color-gold-600: #b88a33;
+  --color-gold-700: #936b22;
+
+  --color-sage-50: #f4f8f5;
+  --color-sage-100: #dce9de;
+  --color-sage-200: #c2d8c6;
+  --color-sage-300: #a4c4ab;
+
+  --color-charcoal-900: #292d29;
+  --color-charcoal-800: #363c36;
+  --color-charcoal-700: #464e46;
+  --color-charcoal-600: #5c665c;
+  --color-charcoal-500: #778377;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-telugu: "Noto Sans Telugu", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+  body {
+    background-color: #f7f3e9;
+    color: #292d29;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #d6a84b;
+    color: #0f2c21;
+  }
+}
+
+/* Custom utility styles */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-telugu {
+  font-family: var(--font-telugu);
+  line-height: 1.6;
+}
+
+.glass-nav {
+  background: rgba(15, 44, 33, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(23, 75, 56, 0.1);
+}
+
+.card-hover {
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 30px -10px rgba(23, 75, 56, 0.15);
+}
+
+/* Subtle, tactile mobile & desktop press feedback */
+.btn-press {
+  transition: transform 0.15s cubic-bezier(0.2, 0.8, 0.4, 1), box-shadow 0.15s ease, background-color 0.15s ease;
+  will-change: transform;
+}
+.btn-press:active {
+  transform: scale(0.965);
+}
+
+.card-press {
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.4, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+  will-change: transform;
+}
+.card-press:active {
+  transform: scale(0.985);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-press,
+  .card-press,
+  .card-hover {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+
+/* Smooth custom scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #f7f3e9;
+}
+::-webkit-scrollbar-thumb {
+  background: #174b38;
+  border-radius: 9999px;
+  border: 2px solid #f7f3e9;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d6a84b;
+}
