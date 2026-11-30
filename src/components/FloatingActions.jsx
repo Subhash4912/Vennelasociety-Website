@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { Heart, ArrowUp } from 'lucide-react';
+import { ArrowUp } from 'lucide-react';
 
 export default function FloatingActions() {
   const { i18n } = useTranslation();
@@ -27,7 +26,7 @@ export default function FloatingActions() {
   return (
     <>
       {/* ========================================================
-          1. LEFT FLOATING ACTIONS: WhatsApp & Quick Donate
+          1. LEFT FLOATING ACTION: WhatsApp
           Slides out smoothly from the left screen edge when scrolling down
           Retracts back off-screen when back at the top
       ======================================================== */}
@@ -53,19 +52,6 @@ export default function FloatingActions() {
           </svg>
           <span className="text-xs font-bold tracking-tight pr-0.5">WhatsApp</span>
         </a>
-
-        {/* Floating Quick Donate Button */}
-        <Link
-          to="/donate"
-          className="flex items-center gap-1.5 px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-full bg-gradient-to-r from-[#f5be38] to-[#e5a93c] hover:from-[#e5a93c] hover:to-[#d4982f] text-[#0c3624] font-black text-xs shadow-xl shadow-amber-500/35 hover:shadow-2xl hover:scale-105 active:scale-95 transition-all group whitespace-nowrap border border-amber-300"
-          aria-label={isTelugu ? 'విరాళం ఇవ్వండి' : 'Donate Now'}
-          title={isTelugu ? 'విరాళం ఇవ్వండి' : 'Donate Now'}
-        >
-          <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-[#0c3624] text-[#0c3624] shrink-0 animate-pulse" />
-          <span className="font-extrabold pr-0.5">
-            {isTelugu ? 'విరాళం' : 'Donate'}
-          </span>
-        </Link>
       </div>
 
       {/* ========================================================

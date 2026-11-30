@@ -4,9 +4,7 @@ import { useTranslation } from 'react-i18next';
 import {
   Menu,
   X,
-  Heart,
   ChevronDown,
-  ChevronRight,
   Globe,
   Phone,
   BookOpen,
@@ -17,26 +15,17 @@ import {
   MapPin,
   Users,
   Info,
-  Award,
-  Target,
-  Camera,
-  Star
+  Camera
 } from 'lucide-react';
 
 export default function Header() {
   const { i18n, t } = useTranslation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [mobileProgramsOpen, setMobileProgramsOpen] = useState(false);
-  const [mobileAboutOpen, setMobileAboutOpen] = useState(false);
-  const [mobileGalleryOpen, setMobileGalleryOpen] = useState(false);
-  const [aboutDropdownOpen, setAboutDropdownOpen] = useState(false);
   const [programsDropdownOpen, setProgramsDropdownOpen] = useState(false);
-  const [galleryDropdownOpen, setGalleryDropdownOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  
-  const aboutDropdownRef = useRef(null);
+
   const programsDropdownRef = useRef(null);
-  const galleryDropdownRef = useRef(null);
   const location = useLocation();
 
   const isTelugu = i18n.language === 'te';
@@ -60,24 +49,14 @@ export default function Header() {
   const closeMenus = () => {
     setMobileMenuOpen(false);
     setMobileProgramsOpen(false);
-    setMobileAboutOpen(false);
-    setMobileGalleryOpen(false);
-    setAboutDropdownOpen(false);
     setProgramsDropdownOpen(false);
-    setGalleryDropdownOpen(false);
   };
 
   // Click outside to close dropdowns
   useEffect(() => {
     const handleClickOutside = (e) => {
-      if (aboutDropdownRef.current && !aboutDropdownRef.current.contains(e.target)) {
-        setAboutDropdownOpen(false);
-      }
       if (programsDropdownRef.current && !programsDropdownRef.current.contains(e.target)) {
         setProgramsDropdownOpen(false);
-      }
-      if (galleryDropdownRef.current && !galleryDropdownRef.current.contains(e.target)) {
-        setGalleryDropdownOpen(false);
       }
     };
     document.addEventListener('mousedown', handleClickOutside);
@@ -91,12 +70,6 @@ export default function Header() {
     localStorage.setItem('i18nextLng', nextLang);
   };
 
-  const aboutSubLinks = [
-    { to: '/about', label: isTelugu ? 'సంస్థ నేపథ్యం & లక్ష్యం' : 'About Vennela Society', icon: Info, desc: isTelugu ? 'స్థాపన, కార్యాచరణ & విలువలు' : 'Founding story & core mission' },
-    { to: '/about#founder', label: isTelugu ? 'వ్యవస్థాపకురాలు వెన్నెల' : 'Meet Founder Vennela', icon: Award, desc: isTelugu ? 'నాయకత్వం & సామాజిక ఆశయం' : 'Grassroots leadership & dedication' },
-    { to: '/about#vision', label: isTelugu ? 'ఆశయం & లక్ష్యాలు' : 'Vision, Mission & Values', icon: Target, desc: isTelugu ? 'గ్రామీణ వికాస మార్గదర్శక సూత్రాలు' : 'Guiding principles for rural upliftment' }
-  ];
-
   const programSubLinks = [
     { to: '/programs', label: t('header.programs_menu.all'), icon: Sparkles, desc: isTelugu ? '5 ప్రధాన సేవా విభాగాలు' : 'Overview of all 5 welfare pillars' },
     { to: '/programs/child-education', label: t('header.programs_menu.child_education'), icon: BookOpen, desc: isTelugu ? 'ఉచిత చదువు, పుస్తకాలు & ట్యూషన్' : 'School kits & evening tutoring' },
@@ -104,21 +77,6 @@ export default function Header() {
     { to: '/programs/elderly-care', label: t('header.programs_menu.elderly_care'), icon: HomeIcon, desc: isTelugu ? 'ఆప్యాయతతో కూడిన వృద్ధాశ్రమం' : '24/7 loving old age shelter' },
     { to: '/programs/women-empowerment', label: t('header.programs_menu.women_empowerment'), icon: Sparkles, desc: isTelugu ? 'ఉచిత కుట్టు శిక్షణ & ఉపాధి' : 'Tailoring & vocational skills' },
     { to: '/programs/rural-development', label: t('header.programs_menu.rural_development'), icon: Trees, desc: isTelugu ? 'మంచినీరు & పారిశుధ్యం' : 'Village water & sanitation' }
-  ];
-
-  const gallerySubLinks = [
-    {
-      to: '/gallery',
-      label: isTelugu ? 'ఫోటో & వీడియో గ్యాలరీ' : 'Photo & Video Gallery',
-      icon: Camera,
-      desc: isTelugu ? 'క్షేత్రస్థాయి సేవా చిత్రాలు & వీడియోలు' : 'Visual moments of our rural impact'
-    },
-    {
-      to: '/success-stories',
-      label: isTelugu ? 'విజయ గాథలు & స్ఫూర్తి కథనాలు' : 'Success Stories & Impact',
-      icon: Star,
-      desc: isTelugu ? 'లబ్ధిదారుల నిజ జీవిత విజయ గాథలు' : 'Real life stories of transformed lives'
-    }
   ];
 
   return (
@@ -174,6 +132,13 @@ export default function Header() {
                 className="font-bold text-[10.5px] sm:text-xs text-white hover:text-[#eab308] transition-colors whitespace-nowrap"
               >
                 +91 97036 44225
+              </a>
+              <span className="text-white/40 hidden md:inline">/</span>
+              <a
+                href="tel:+916305290228"
+                className="font-bold text-[10.5px] sm:text-xs text-white hover:text-[#eab308] transition-colors whitespace-nowrap hidden md:inline"
+              >
+                +91 63052 90228
               </a>
             </div>
 
@@ -286,7 +251,7 @@ export default function Header() {
               fill="#059669"
               fillOpacity="0.25"
             />
-            
+
             {/* Silhouettes of Celebrating People / Children Raising Hands */}
             {/* Person 1 */}
             <circle cx="280" cy="50" r="5" fill="#047857" />
@@ -374,10 +339,9 @@ export default function Header() {
               <NavLink
                 to="/"
                 className={({ isActive }) =>
-                  `px-3 xl:px-3.5 2xl:px-4 py-1.5 2xl:py-2 rounded-xl flex items-center gap-1.5 font-bold transition-all shadow-sm whitespace-nowrap shrink-0 ${
-                    isActive
-                      ? 'bg-[#0c3624] text-white border-b-2 border-[#e5a93c] shadow-emerald-950/20'
-                      : 'text-[#0c3624] hover:bg-forest-50 hover:text-forest-900'
+                  `px-3 xl:px-3.5 2xl:px-4 py-1.5 2xl:py-2 rounded-xl flex items-center gap-1.5 font-bold transition-all shadow-sm whitespace-nowrap shrink-0 ${isActive
+                    ? 'bg-[#0c3624] text-white border-b-2 border-[#e5a93c] shadow-emerald-950/20'
+                    : 'text-[#0c3624] hover:bg-forest-50 hover:text-forest-900'
                   }`
                 }
               >
@@ -385,65 +349,20 @@ export default function Header() {
                 <span>{t('header.home')}</span>
               </NavLink>
 
-              {/* About Us Dropdown */}
-              <div className="relative shrink-0" ref={aboutDropdownRef}>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setAboutDropdownOpen(!aboutDropdownOpen);
-                    setProgramsDropdownOpen(false);
-                    setGalleryDropdownOpen(false);
-                  }}
-                  onMouseEnter={() => setAboutDropdownOpen(true)}
-                  className={`flex items-center gap-1 px-2 xl:px-2.5 2xl:px-3 py-1.5 2xl:py-2 rounded-lg transition-colors cursor-pointer font-semibold whitespace-nowrap ${
-                    location.pathname.startsWith('/about')
-                      ? 'text-[#0c3624] font-bold underline decoration-[#e5a93c] decoration-2 underline-offset-4'
-                      : 'text-[#1f2421] hover:text-[#0c3624]'
-                  }`}
-                  aria-expanded={aboutDropdownOpen}
-                >
-                  <span>{t('header.about')}</span>
-                  <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${aboutDropdownOpen ? 'rotate-180' : ''}`} />
-                </button>
+              {/* About Us Direct NavLink */}
+              <NavLink
+                to="/about"
+                className={({ isActive }) =>
+                  `px-2 xl:px-2.5 2xl:px-3 py-1.5 2xl:py-2 rounded-lg transition-colors font-semibold whitespace-nowrap shrink-0 ${isActive
+                    ? 'text-[#0c3624] font-bold underline decoration-[#e5a93c] decoration-2 underline-offset-4'
+                    : 'text-[#1f2421] hover:text-[#0c3624]'
+                  }`
+                }
+              >
+                <span>{t('header.about')}</span>
+              </NavLink>
 
-                {aboutDropdownOpen && (
-                  <div
-                    onMouseLeave={() => setAboutDropdownOpen(false)}
-                    className="absolute left-0 mt-1 w-72 bg-white rounded-2xl shadow-2xl border border-gold-400/30 p-2 z-50 animate-in fade-in slide-in-from-top-2 duration-150"
-                  >
-                    <div className="p-2 border-b border-gray-100 mb-1">
-                      <p className="text-[11px] font-bold text-gold-600 uppercase tracking-wider">
-                        {isTelugu ? 'సంస్థ నేపథ్యం' : 'Society Leadership'}
-                      </p>
-                    </div>
-                    {aboutSubLinks.map((item) => {
-                      const Icon = item.icon;
-                      return (
-                        <Link
-                          key={item.to}
-                          to={item.to}
-                          onClick={() => setAboutDropdownOpen(false)}
-                          className="flex items-start gap-3 p-2 rounded-xl hover:bg-forest-50 text-charcoal-800 transition-colors group"
-                        >
-                          <div className="p-2 rounded-lg bg-forest-100 text-[#0c3624] group-hover:bg-[#0c3624] group-hover:text-gold-300 transition-colors mt-0.5">
-                            <Icon className="w-4 h-4" />
-                          </div>
-                          <div>
-                            <div className="text-sm font-semibold text-charcoal-900 group-hover:text-[#0c3624]">
-                              {item.label}
-                            </div>
-                            <div className="text-[11px] text-charcoal-500 leading-tight mt-0.5">
-                              {item.desc}
-                            </div>
-                          </div>
-                        </Link>
-                      );
-                    })}
-                  </div>
-                )}
-              </div>
-
-              {/* Subtle Divider (hidden on tight xl, visible on 2xl) */}
+              {/* Subtle Divider */}
               <span className="text-gray-300/80 font-light select-none px-0.5 hidden 2xl:inline">|</span>
 
               {/* Our Programs Dropdown */}
@@ -452,15 +371,12 @@ export default function Header() {
                   type="button"
                   onClick={() => {
                     setProgramsDropdownOpen(!programsDropdownOpen);
-                    setAboutDropdownOpen(false);
-                    setGalleryDropdownOpen(false);
                   }}
                   onMouseEnter={() => setProgramsDropdownOpen(true)}
-                  className={`flex items-center gap-1 px-2 xl:px-2.5 2xl:px-3 py-1.5 2xl:py-2 rounded-lg transition-colors cursor-pointer font-semibold whitespace-nowrap ${
-                    location.pathname.startsWith('/programs')
+                  className={`flex items-center gap-1 px-2 xl:px-2.5 2xl:px-3 py-1.5 2xl:py-2 rounded-lg transition-colors cursor-pointer font-semibold whitespace-nowrap ${location.pathname.startsWith('/programs')
                       ? 'text-[#0c3624] font-bold underline decoration-[#e5a93c] decoration-2 underline-offset-4'
                       : 'text-[#1f2421] hover:text-[#0c3624]'
-                  }`}
+                    }`}
                   aria-expanded={programsDropdownOpen}
                 >
                   <span>{t('header.programs')}</span>
@@ -504,72 +420,32 @@ export default function Header() {
                 )}
               </div>
 
-              {/* Gallery & Success Stories Dropdown (Consolidated into Gallery to free up space) */}
-              <div className="relative shrink-0" ref={galleryDropdownRef}>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setGalleryDropdownOpen(!galleryDropdownOpen);
-                    setAboutDropdownOpen(false);
-                    setProgramsDropdownOpen(false);
-                  }}
-                  onMouseEnter={() => setGalleryDropdownOpen(true)}
-                  className={`flex items-center gap-1 px-2 xl:px-2.5 2xl:px-3 py-1.5 2xl:py-2 rounded-lg transition-colors cursor-pointer font-semibold whitespace-nowrap ${
-                    location.pathname.startsWith('/gallery') || location.pathname.startsWith('/success-stories')
-                      ? 'text-[#0c3624] font-bold underline decoration-[#e5a93c] decoration-2 underline-offset-4'
-                      : 'text-[#1f2421] hover:text-[#0c3624]'
-                  }`}
-                  aria-expanded={galleryDropdownOpen}
-                >
-                  <span>{t('header.gallery')}</span>
-                  <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${galleryDropdownOpen ? 'rotate-180' : ''}`} />
-                </button>
+              {/* Subtle Divider */}
+              <span className="text-gray-300/80 font-light select-none px-0.5 hidden 2xl:inline">|</span>
 
-                {galleryDropdownOpen && (
-                  <div
-                    onMouseLeave={() => setGalleryDropdownOpen(false)}
-                    className="absolute left-0 mt-1 w-72 bg-white rounded-2xl shadow-2xl border border-gold-400/30 p-2 z-50 animate-in fade-in slide-in-from-top-2 duration-150"
-                  >
-                    <div className="p-2 border-b border-gray-100 mb-1">
-                      <p className="text-[11px] font-bold text-gold-600 uppercase tracking-wider">
-                        {isTelugu ? 'దృశ్య & విజయ సమాహారం' : 'Impact & Visuals'}
-                      </p>
-                    </div>
-                    {gallerySubLinks.map((item) => {
-                      const Icon = item.icon;
-                      return (
-                        <Link
-                          key={item.to}
-                          to={item.to}
-                          onClick={() => setGalleryDropdownOpen(false)}
-                          className="flex items-start gap-3 p-2 rounded-xl hover:bg-forest-50 text-charcoal-800 transition-colors group"
-                        >
-                          <div className="p-2 rounded-lg bg-forest-100 text-[#0c3624] group-hover:bg-[#0c3624] group-hover:text-gold-300 transition-colors mt-0.5">
-                            <Icon className="w-4 h-4" />
-                          </div>
-                          <div>
-                            <div className="text-sm font-semibold text-charcoal-900 group-hover:text-[#0c3624]">
-                              {item.label}
-                            </div>
-                            <div className="text-[11px] text-charcoal-500 leading-tight mt-0.5">
-                              {item.desc}
-                            </div>
-                          </div>
-                        </Link>
-                      );
-                    })}
-                  </div>
-                )}
-              </div>
+              {/* Direct Gallery Link */}
+              <NavLink
+                to="/gallery"
+                className={({ isActive }) =>
+                  `px-2 xl:px-2.5 2xl:px-3 py-1.5 2xl:py-2 rounded-lg transition-colors font-semibold whitespace-nowrap shrink-0 ${isActive
+                    ? 'text-[#0c3624] font-bold underline decoration-[#e5a93c] decoration-2 underline-offset-4'
+                    : 'text-[#1f2421] hover:text-[#0c3624]'
+                  }`
+                }
+              >
+                <span>{t('header.gallery')}</span>
+              </NavLink>
+
+              {/* Subtle Divider */}
+              <span className="text-gray-300/80 font-light select-none px-0.5 hidden 2xl:inline">|</span>
 
               {/* Contact & Volunteer */}
               <NavLink
                 to="/contact"
                 className={({ isActive }) =>
-                  `px-2 xl:px-2.5 2xl:px-3 py-1.5 2xl:py-2 rounded-lg transition-colors font-semibold whitespace-nowrap shrink-0 ${
-                    isActive
-                      ? 'text-[#0c3624] font-bold underline decoration-[#e5a93c] decoration-2 underline-offset-4'
-                      : 'text-[#1f2421] hover:text-[#0c3624]'
+                  `px-2 xl:px-2.5 2xl:px-3 py-1.5 2xl:py-2 rounded-lg transition-colors font-semibold whitespace-nowrap shrink-0 ${isActive
+                    ? 'text-[#0c3624] font-bold underline decoration-[#e5a93c] decoration-2 underline-offset-4'
+                    : 'text-[#1f2421] hover:text-[#0c3624]'
                   }`
                 }
               >
@@ -580,16 +456,15 @@ export default function Header() {
 
             {/* ========================================================
                 C. RIGHT ACTIONS
-                1. 'తెలుగు / English' Language Toggle Button (Compact on xl, Full on 2xl)
-                2. 'Donate Now' Golden Yellow Pill Button with Heart & Arrow (100% visible, fully padded, never clipped)
-                3. Mobile Menu Toggle
+                1. 'తెలుగు / English' Language Toggle Button
+                2. Mobile Menu Toggle
             ======================================================== */}
             <div className="flex items-center gap-1.5 sm:gap-2 xl:gap-2 2xl:gap-3 shrink-0">
               {/* Telugu / English Language Switcher Button */}
               <button
                 onClick={toggleLanguage}
                 type="button"
-                className="inline-flex items-center gap-1 sm:gap-1.5 px-2 xl:px-2.5 2xl:px-3.5 py-1.5 sm:py-2 2xl:py-2.5 rounded-full border border-[#0c3624] sm:border-2 bg-white hover:bg-forest-50 text-[#0c3624] font-bold text-[11px] sm:text-xs transition-all shadow-sm cursor-pointer hover:border-forest-800 shrink-0 whitespace-nowrap"
+                className="inline-flex items-center gap-1 sm:gap-1.5 px-2.5 xl:px-3 2xl:px-4 py-1.5 sm:py-2 2xl:py-2.5 rounded-full border border-[#0c3624] sm:border-2 bg-white hover:bg-forest-50 text-[#0c3624] font-bold text-[11px] sm:text-xs transition-all shadow-sm cursor-pointer hover:border-forest-800 shrink-0 whitespace-nowrap"
                 title={isTelugu ? 'Switch to English' : 'తెలుగులోకి మార్చండి'}
                 aria-label="Toggle language between Telugu and English"
               >
@@ -607,16 +482,6 @@ export default function Header() {
                   </span>
                 </span>
               </button>
-
-              {/* Donate Now Button (Hidden on Mobile, Visible on Tablet & Desktop with guaranteed full padding & visibility) */}
-              <Link
-                to="/donate"
-                className="hidden sm:inline-flex items-center gap-1.5 sm:gap-2 px-3.5 xl:px-4 2xl:px-5 py-1.5 sm:py-2 2xl:py-2.5 rounded-full bg-gradient-to-r from-[#f5be38] to-[#e5a93c] hover:from-[#e5a93c] hover:to-[#d4982f] text-[#0c3624] font-black text-xs sm:text-xs 2xl:text-sm tracking-tight shadow-md shadow-amber-400/25 hover:shadow-lg transition-all shrink-0 whitespace-nowrap cursor-pointer hover:scale-[1.02] active:scale-[0.98]"
-              >
-                <Heart className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-[#0c3624] text-[#0c3624] shrink-0" />
-                <span className="shrink-0">{t('header.donate')}</span>
-                <ChevronRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 stroke-[3] text-[#0c3624] shrink-0" />
-              </Link>
 
               {/* Mobile Menu Button - Clearly Labeled "Menu" so users know it opens the Sidebar */}
               <button
@@ -728,8 +593,7 @@ export default function Header() {
                   to="/"
                   onClick={closeMenus}
                   className={({ isActive }) =>
-                    `px-3 py-2.5 rounded-xl text-sm font-semibold transition-colors flex items-center gap-3 ${
-                      isActive ? 'bg-gold-500 text-forest-950 font-bold shadow-md' : 'text-cream-100 hover:bg-white/10'
+                    `px-3 py-2.5 rounded-xl text-sm font-semibold transition-colors flex items-center gap-3 ${isActive ? 'bg-gold-500 text-forest-950 font-bold shadow-md' : 'text-cream-100 hover:bg-white/10'
                     }`
                   }
                 >
@@ -737,46 +601,18 @@ export default function Header() {
                   <span>{t('header.home')}</span>
                 </NavLink>
 
-                {/* 2. About Us with Accordion */}
-                <div className="rounded-xl overflow-hidden border border-white/10 bg-white/5">
-                  <div className="flex items-center justify-between px-3 py-2.5">
-                    <NavLink
-                      to="/about"
-                      onClick={closeMenus}
-                      className={({ isActive }) =>
-                        `text-sm font-semibold flex items-center gap-2.5 ${
-                          isActive ? 'text-gold-400 font-bold' : 'text-cream-100 hover:text-gold-300'
-                        }`
-                      }
-                    >
-                      <Info className="w-4 h-4 text-gold-400 shrink-0" />
-                      <span>{t('header.about')}</span>
-                    </NavLink>
-                    <button
-                      type="button"
-                      onClick={() => setMobileAboutOpen(!mobileAboutOpen)}
-                      className="p-1 text-gold-400 hover:text-white"
-                      aria-label="Toggle About Submenu"
-                    >
-                      <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${mobileAboutOpen ? 'rotate-180' : ''}`} />
-                    </button>
-                  </div>
-                  {mobileAboutOpen && (
-                    <div className="px-2 pb-2 space-y-1 bg-forest-900/60 pt-1 border-t border-white/5">
-                      {aboutSubLinks.map((item) => (
-                        <NavLink
-                          key={item.to}
-                          to={item.to}
-                          onClick={closeMenus}
-                          className="px-2.5 py-1.5 rounded-lg text-xs font-medium text-forest-200 hover:text-white hover:bg-white/10 transition-colors flex items-center gap-2"
-                        >
-                          <item.icon className="w-3.5 h-3.5 text-gold-400 shrink-0" />
-                          <span>{item.label}</span>
-                        </NavLink>
-                      ))}
-                    </div>
-                  )}
-                </div>
+                {/* 2. About Us Direct */}
+                <NavLink
+                  to="/about"
+                  onClick={closeMenus}
+                  className={({ isActive }) =>
+                    `px-3 py-2.5 rounded-xl text-sm font-semibold transition-colors flex items-center gap-3 ${isActive ? 'bg-gold-500 text-forest-950 font-bold shadow-md' : 'text-cream-100 hover:bg-white/10'
+                    }`
+                  }
+                >
+                  <Info className="w-4 h-4 text-gold-400 shrink-0" />
+                  <span>{t('header.about')}</span>
+                </NavLink>
 
                 {/* 3. Our Programs with Full Submenu */}
                 <div className="rounded-xl overflow-hidden border border-white/10 bg-white/5">
@@ -785,8 +621,7 @@ export default function Header() {
                       to="/programs"
                       onClick={closeMenus}
                       className={({ isActive }) =>
-                        `text-sm font-semibold flex items-center gap-2.5 ${
-                          isActive ? 'text-gold-400 font-bold' : 'text-cream-100 hover:text-gold-300'
+                        `text-sm font-semibold flex items-center gap-2.5 ${isActive ? 'text-gold-400 font-bold' : 'text-cream-100 hover:text-gold-300'
                         }`
                       }
                     >
@@ -810,8 +645,7 @@ export default function Header() {
                           to={item.to}
                           onClick={closeMenus}
                           className={({ isActive }) =>
-                            `px-2.5 py-1.5 rounded-lg text-xs font-medium transition-colors flex items-center gap-2 ${
-                              isActive ? 'bg-gold-500/20 text-gold-300 font-bold border border-gold-400/30' : 'text-forest-200 hover:text-white hover:bg-white/10'
+                            `px-2.5 py-1.5 rounded-lg text-xs font-medium transition-colors flex items-center gap-2 ${isActive ? 'bg-gold-500/20 text-gold-300 font-bold border border-gold-400/30' : 'text-forest-200 hover:text-white hover:bg-white/10'
                             }`
                           }
                         >
@@ -823,107 +657,36 @@ export default function Header() {
                   )}
                 </div>
 
-                {/* 5. Gallery & Success Stories */}
-                <div className="rounded-xl overflow-hidden border border-white/10 bg-white/5">
-                  <div className="flex items-center justify-between px-3 py-2.5">
-                    <NavLink
-                      to="/gallery"
-                      onClick={closeMenus}
-                      className={({ isActive }) =>
-                        `text-sm font-semibold flex items-center gap-2.5 ${
-                          isActive ? 'text-gold-400 font-bold' : 'text-cream-100 hover:text-gold-300'
-                        }`
-                      }
-                    >
-                      <Camera className="w-4 h-4 text-gold-400 shrink-0" />
-                      <span>{t('header.gallery')}</span>
-                    </NavLink>
-                    <button
-                      type="button"
-                      onClick={() => setMobileGalleryOpen(!mobileGalleryOpen)}
-                      className="p-1 text-gold-400 hover:text-white"
-                      aria-label="Toggle Gallery Submenu"
-                    >
-                      <ChevronDown className={`w-4 h-4 transition-transform duration-200 ${mobileGalleryOpen ? 'rotate-180' : ''}`} />
-                    </button>
-                  </div>
-                  {mobileGalleryOpen && (
-                    <div className="px-2 pb-2 space-y-1 bg-forest-900/60 pt-1 border-t border-white/5">
-                      {gallerySubLinks.map((item) => (
-                        <NavLink
-                          key={item.to}
-                          to={item.to}
-                          onClick={closeMenus}
-                          className={({ isActive }) =>
-                            `px-2.5 py-1.5 rounded-lg text-xs font-medium transition-colors flex items-center gap-2 ${
-                              isActive ? 'bg-gold-500/20 text-gold-300 font-bold border border-gold-400/30' : 'text-forest-200 hover:text-white hover:bg-white/10'
-                            }`
-                          }
-                        >
-                          <item.icon className="w-3.5 h-3.5 text-gold-400 shrink-0" />
-                          <span>{item.label}</span>
-                        </NavLink>
-                      ))}
-                    </div>
-                  )}
-                </div>
-
-                {/* 6. Success Stories Link Directly */}
+                {/* 4. Direct Gallery Link */}
                 <NavLink
-                  to="/success-stories"
+                  to="/gallery"
                   onClick={closeMenus}
                   className={({ isActive }) =>
-                    `px-3 py-2.5 rounded-xl text-sm font-semibold transition-colors flex items-center gap-3 ${
-                      isActive ? 'bg-gold-500 text-forest-950 font-bold shadow-md' : 'text-cream-100 hover:bg-white/10'
+                    `px-3 py-2.5 rounded-xl text-sm font-semibold transition-colors flex items-center gap-3 ${isActive ? 'bg-gold-500 text-forest-950 font-bold shadow-md' : 'text-cream-100 hover:bg-white/10'
                     }`
                   }
                 >
-                  <Star className="w-4 h-4 text-gold-400 shrink-0" />
-                  <span>{t('header.stories')}</span>
+                  <Camera className="w-4 h-4 text-gold-400 shrink-0" />
+                  <span>{t('header.gallery')}</span>
                 </NavLink>
 
-                {/* 7. Contact & Volunteer */}
+                {/* 5. Contact & Volunteer */}
                 <NavLink
                   to="/contact"
                   onClick={closeMenus}
                   className={({ isActive }) =>
-                    `px-3 py-2.5 rounded-xl text-sm font-semibold transition-colors flex items-center gap-3 ${
-                      isActive ? 'bg-gold-500 text-forest-950 font-bold shadow-md' : 'text-cream-100 hover:bg-white/10'
+                    `px-3 py-2.5 rounded-xl text-sm font-semibold transition-colors flex items-center gap-3 ${isActive ? 'bg-gold-500 text-forest-950 font-bold shadow-md' : 'text-cream-100 hover:bg-white/10'
                     }`
                   }
                 >
                   <Phone className="w-4 h-4 text-gold-400 shrink-0" />
                   <span>{t('header.contact')}</span>
                 </NavLink>
-
-                {/* 8. Donate Us */}
-                <NavLink
-                  to="/donate"
-                  onClick={closeMenus}
-                  className={({ isActive }) =>
-                    `px-3 py-2.5 rounded-xl text-sm font-bold transition-colors flex items-center gap-3 ${
-                      isActive ? 'bg-gold-500 text-forest-950 font-black shadow-md' : 'text-gold-300 hover:bg-white/10'
-                    }`
-                  }
-                >
-                  <Heart className="w-4 h-4 fill-gold-400 text-gold-400 shrink-0" />
-                  <span>{t('header.donate')}</span>
-                </NavLink>
               </div>
             </div>
 
             {/* Pinned Bottom Actions in Sidebar */}
             <div className="p-4 bg-emerald-950 border-t border-white/15 space-y-2.5 shrink-0">
-              <Link
-                to="/donate"
-                onClick={closeMenus}
-                className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-gradient-to-r from-[#f5be38] to-[#e5a93c] text-[#0c3624] font-black text-sm shadow-lg cursor-pointer hover:scale-[1.02] transition-transform"
-              >
-                <Heart className="w-4 h-4 fill-[#0c3624] text-[#0c3624]" />
-                <span>{t('header.donate')}</span>
-                <ChevronRight className="w-4 h-4 stroke-[3]" />
-              </Link>
-
               {/* Telugu / English Language Switcher in Mobile Sidebar */}
               <button
                 onClick={() => {
@@ -944,13 +707,24 @@ export default function Header() {
                 </span>
               </button>
 
-              <a
-                href="tel:+919703644225"
-                className="w-full flex items-center justify-center gap-2 py-2 rounded-xl bg-white/10 text-cream-100 font-medium text-xs hover:bg-white/20 transition-colors"
-              >
-                <Phone className="w-3.5 h-3.5 text-gold-400" />
-                <span>+91 97036 44225 ({t('header.helpline_label')})</span>
-              </a>
+              <div className="grid grid-cols-2 gap-2">
+                <a
+                  href="tel:+919703644225"
+                  className="flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-white/10 text-cream-100 font-bold text-xs hover:bg-white/20 transition-colors"
+                  aria-label="Call Helpline 1"
+                >
+                  <Phone className="w-3.5 h-3.5 text-gold-400 shrink-0" />
+                  <span>97036 44225</span>
+                </a>
+                <a
+                  href="tel:+916305290228"
+                  className="flex items-center justify-center gap-1.5 py-2 px-2 rounded-xl bg-white/10 text-cream-100 font-bold text-xs hover:bg-white/20 transition-colors"
+                  aria-label="Call Helpline 2"
+                >
+                  <Phone className="w-3.5 h-3.5 text-gold-400 shrink-0" />
+                  <span>63052 90228</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>

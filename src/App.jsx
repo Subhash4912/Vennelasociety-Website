@@ -16,8 +16,6 @@ import ElderlyCare from './pages/ElderlyCare';
 import WomenEmpowerment from './pages/WomenEmpowerment';
 import RuralDevelopment from './pages/RuralDevelopment';
 import Gallery from './pages/Gallery';
-import SuccessStories from './pages/SuccessStories';
-import DonateUs from './pages/DonateUs';
 import Contact from './pages/Contact';
 import NotFound from './pages/NotFound';
 
@@ -47,8 +45,8 @@ export default function App() {
             <Route path="/programs/rural-development" element={<RuralDevelopment />} />
             <Route path="/government-initiatives" element={<Navigate to="/programs" replace />} />
             <Route path="/gallery" element={<Gallery />} />
-            <Route path="/success-stories" element={<SuccessStories />} />
-            <Route path="/donate" element={<DonateUs />} />
+            <Route path="/success-stories" element={<Navigate to="/gallery" replace />} />
+            <Route path="/donate" element={<Navigate to="/contact" replace />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="*" element={<NotFound />} />
           </Routes>

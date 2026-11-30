@@ -3,10 +3,10 @@ import { Link } from 'react-router-dom';
 import ProgramSubNav from '../components/ProgramSubNav';
 import {
   Utensils,
-  Heart,
   CheckCircle2,
   MapPin,
-  Camera
+  Camera,
+  ArrowRight
 } from 'lucide-react';
 
 export default function FoodSupport() {
@@ -138,55 +138,54 @@ export default function FoodSupport() {
           </div>
         </div>
 
-        {/* Support Options */}
+        {/* Key Food Support Pillars */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
           <div className="p-6 rounded-3xl bg-white border border-forest-100 shadow-sm space-y-2 text-center hover:shadow-lg transition-shadow">
             <h3 className="text-lg font-bold text-forest-950">
-              {isTelugu ? 'ఒక రోజు అన్నదానం' : 'Day of Meals'}
+              {isTelugu ? 'నిత్యాన్నదానం' : 'Daily Warm Meals'}
             </h3>
-            <p className="text-2xl font-extrabold text-gold-600 font-display">₹1,500</p>
-            <p className="text-xs text-charcoal-600">
-              {isTelugu ? 'వృద్ధాశ్రమ నివాసితులకు ఒక రోజంతా పోషకమైన భోజనం' : 'Provides breakfast, lunch & dinner for all shelter elders'}
+            <p className="text-xs text-charcoal-600 leading-relaxed pt-1">
+              {isTelugu ? 'వృద్ధాశ్రమ నివాసితులకు రోజూ వేడి, పోషకమైన భోజనం నిరంతరాయంగా అందించబడుతుంది.' : 'Providing nutritious warm breakfast, lunch and dinner every day to shelter residents.'}
             </p>
           </div>
 
           <div className="p-6 rounded-3xl bg-white border border-forest-100 shadow-sm space-y-2 text-center hover:shadow-lg transition-shadow">
             <h3 className="text-lg font-bold text-forest-950">
-              {isTelugu ? 'నెలవారీ సరుకుల కిట్' : 'Monthly Grocery Kit'}
+              {isTelugu ? 'నిరుపేదలకు సరుకుల కిట్స్' : 'Essential Grocery Kits'}
             </h3>
-            <p className="text-2xl font-extrabold text-gold-600 font-display">₹2,500</p>
-            <p className="text-xs text-charcoal-600">
-              {isTelugu ? 'ఒక నిరుపేద కుటుంబానికి నెల రోజుల బియ్యం, పప్పులు, నూనె' : 'Rice, dal, oil & spices for an impoverished rural household'}
+            <p className="text-xs text-charcoal-600 leading-relaxed pt-1">
+              {isTelugu ? 'వితంతువులు, దివ్యాంగులు మరియు నిరుపేద కుటుంబాలకు బియ్యం, పప్పులు, నూనె సరుకుల పంపిణీ.' : 'Monthly distribution of staple grains and groceries to vulnerable rural households.'}
             </p>
           </div>
 
           <div className="p-6 rounded-3xl bg-white border border-forest-100 shadow-sm space-y-2 text-center hover:shadow-lg transition-shadow">
             <h3 className="text-lg font-bold text-forest-950">
-              {isTelugu ? 'ప్రత్యేక వేడుకల భోజనం' : 'Special Event Sponsor'}
+              {isTelugu ? 'క్షేత్రస్థాయి ఆహార వితరణ' : 'Community Meal Drives'}
             </h3>
-            <p className="text-2xl font-extrabold text-gold-600 font-display">₹5,000</p>
-            <p className="text-xs text-charcoal-600">
-              {isTelugu ? 'మీ పుట్టినరోజు లేదా ప్రత్యేక సందర్భాలలో అన్నదానం' : 'Sponsor festive meals on birthdays or anniversaries'}
+            <p className="text-xs text-charcoal-600 leading-relaxed pt-1">
+              {isTelugu ? 'పండుగలు మరియు ప్రత్యేక సందర్భాలలో గ్రామీణ ఆవాసాలలో సామూహిక అన్నదాన కార్యక్రమాలు.' : 'Organizing collective food relief drives across underserved hamlets in Andhra Pradesh.'}
             </p>
           </div>
         </div>
 
-        {/* CTA */}
+        {/* Community Food Mission CTA */}
         <div className="bg-gradient-to-r from-forest-900 to-forest-800 rounded-3xl p-8 sm:p-12 text-white text-center space-y-6 shadow-xl">
           <Utensils className="w-12 h-12 text-gold-400 mx-auto" />
           <h3 className={`text-2xl sm:text-4xl font-bold text-cream-100 ${isTelugu ? 'font-telugu' : 'font-display'}`}>
-            {isTelugu ? 'ఆకలితో ఉన్న వారికి మీ చేతుల మీదుగా అన్నదానం చేయండి' : 'Join Us in Fighting Rural Hunger'}
+            {isTelugu ? 'ఆకలి నిర్మూలన ప్రయాణంలో మాతో భాగస్వాములు అవ్వండి' : 'Join Us in Fighting Rural Hunger'}
           </h3>
-          <p className="text-sm text-forest-200 max-w-2xl mx-auto">
-            {t('donate_cta.desc')}
+          <p className="text-sm text-forest-200 max-w-2xl mx-auto leading-relaxed">
+            {isTelugu
+              ? 'మా అన్నదాన కార్యక్రమాలలో వాలంటీర్‌గా పాల్గొనడానికి లేదా గ్రామాల్లో ఆహార సహాయం అవసరమైన వారిని తెలియజేయడానికి మమ్మల్ని సంప్రదించండి.'
+              : 'Reach out to volunteer with our daily food distribution drives or connect us with communities needing nutritional support.'}
           </p>
           <div className="pt-2">
             <Link
-              to="/donate"
+              to="/contact"
               className="px-8 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-forest-950 font-bold text-sm shadow-lg transition-transform hover:scale-105 inline-flex items-center gap-2 cursor-pointer"
             >
-              <Heart className="w-4 h-4 fill-forest-950" />
-              <span>{t('header.donate')}</span>
+              <span>{isTelugu ? 'మమ్మల్ని సంప్రదించండి' : 'Contact Our Team'}</span>
+              <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
         </div>

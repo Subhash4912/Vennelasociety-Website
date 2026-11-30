@@ -3,10 +3,10 @@ import { Link } from 'react-router-dom';
 import ProgramSubNav from '../components/ProgramSubNav';
 import {
   Sparkles,
-  Heart,
   MapPin,
   Camera,
-  Scissors
+  Scissors,
+  ArrowRight
 } from 'lucide-react';
 
 export default function WomenEmpowerment() {
@@ -207,24 +207,24 @@ export default function WomenEmpowerment() {
           </div>
         </div>
 
-        {/* Sponsor a Machine CTA */}
+        {/* Empowerment Collaboration CTA */}
         <div className="bg-gradient-to-r from-forest-900 to-forest-800 rounded-3xl p-8 sm:p-12 text-white text-center space-y-6 shadow-xl">
           <Sparkles className="w-12 h-12 text-gold-400 mx-auto" />
           <h3 className={`text-2xl sm:text-4xl font-bold text-cream-100 ${isTelugu ? 'font-telugu' : 'font-display'}`}>
-            {isTelugu ? 'ఒక గ్రామీణ మహిళకు కుట్టుమిషన్ బహుమతిగా ఇవ్వండి' : 'Gift a Sewing Machine to a Deserving Woman'}
+            {isTelugu ? 'మహిళా సాధికారత ప్రయాణంలో తోడ్పడండి' : 'Empower Rural Women with Livelihood Skills'}
           </h3>
-          <p className="text-sm text-forest-200 max-w-2xl mx-auto">
+          <p className="text-sm text-forest-200 max-w-2xl mx-auto leading-relaxed">
             {isTelugu
-              ? 'రూ. 5,000 సహాయంతో శిక్షణ పూర్తి చేసుకున్న నిరుపేద మహిళకు కుట్టుమిషన్ మరియు టైలరింగ్ టూల్‌కిట్ అందించి ఆమె జీవితంలో స్థిరమైన ఉపాధిని నింపవచ్చు.'
-              : '₹5,000 sponsors a heavy-duty sewing machine kit for a graduate trainee, immediately establishing her independent home tailoring livelihood.'}
+              ? 'ఉచిత కుట్టు శిక్షణ కేంద్రాలు, మహిళా స్వయం ఉపాధి మరియు మార్కెటింగ్ నైపుణ్యాల కల్పనలో భాగస్వాములు కావడానికి మమ్మల్ని సంప్రదించండి.'
+              : 'Collaborate with our vocational tailoring centers, mentor rural women in self-employment, and support grassroots women empowerment initiatives.'}
           </p>
           <div className="pt-2">
             <Link
-              to="/donate"
+              to="/contact"
               className="px-8 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-forest-950 font-bold text-sm shadow-lg transition-transform hover:scale-105 inline-flex items-center gap-2 cursor-pointer"
             >
-              <Heart className="w-4 h-4 fill-forest-950" />
-              <span>{isTelugu ? 'కుట్టుమిషన్ స్పాన్సర్ చేయండి' : 'Sponsor A Sewing Machine'}</span>
+              <span>{isTelugu ? 'మమ్మల్ని సంప్రదించండి' : 'Contact Our Team'}</span>
+              <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
         </div>

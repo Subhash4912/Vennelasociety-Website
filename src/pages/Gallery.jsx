@@ -32,7 +32,6 @@ function SafeImage({ src, fallback, alt, className = '', ...props }) {
 export default function Gallery() {
   const { i18n, t } = useTranslation();
   const isTelugu = i18n.language === 'te';
-  const [activeFilter, setActiveFilter] = useState('all');
   const [activeModalItem, setActiveModalItem] = useState(null);
 
   // 100% Real Fieldwork, Awards & Ground Action Photographs (Kurnool & Gudipadu, AP)
@@ -45,8 +44,8 @@ export default function Gallery() {
       category: 'awards',
       titleEn: 'Maksh Global Foundation South India Awards Presentation',
       titleTe: 'మాక్ష్ గ్లోబల్ ఫౌండేషన్ సౌత్ ఇండియా అవార్డ్స్ ప్రతిష్టాత్మక గౌరవం',
-      descEn: 'Smt. Vennela receiving the prestigious Kamadhenu golden memento and official citation honoring grassroots humanitarian service.',
-      descTe: 'నిరుపేదల అభ్యున్నతికి చేసిన విశేష సేవలకు గాను కామధేను బంగారు జ్ఞాపికతో సత్కరించిన మాక్ష్ గ్లోబల్ ఫౌండేషన్.'
+      descEn: 'Founder B. Elizabeth Rani, B.A. receiving the prestigious Kamadhenu golden memento and official citation honoring grassroots humanitarian service.',
+      descTe: 'నిరుపేదల అభ్యున్నతికి చేసిన విశేష సేవలకు గాను వ్యవస్థాపకురాలు బి. ఎలిజబెత్ రాణి, B.A. గారికి కామధేను బంగారు జ్ఞాపికతో సత్కరించిన మాక్ష్ గ్లోబల్ ఫౌండేషన్.'
     },
     {
       id: 2,
@@ -73,10 +72,10 @@ export default function Gallery() {
       src: '/assets/images/logo/vennela-founder.jpeg',
       fallback: '/assets/images/real/vennela-founder.jpeg',
       category: 'awards',
-      titleEn: 'Founder Smt. Vennela — Keynote Address & Leadership Honor',
-      titleTe: 'శ్రీమతి వెన్నెలా గారి ప్రసంగం — ఉత్తమ నాయకత్వ సత్కారం',
-      descEn: 'Founder Smt. Vennela addressing the audience after receiving the State Leadership Award for dedicated grassroots social service.',
-      descTe: 'గ్రామీణ ప్రాంతాల్లో విశేష సేవలు అందించినందుకు ఉత్తమ నాయకత్వ పురస్కారం అందుకుంటూ ప్రసంగిస్తున్న శ్రీమతి వెన్నెలా గారు.'
+      titleEn: 'Founder B. Elizabeth Rani, B.A. — Keynote Address & Leadership Honor',
+      titleTe: 'బి. ఎలిజబెత్ రాణి, B.A. గారి ప్రసంగం — ఉత్తమ నాయకత్వ సత్కారం',
+      descEn: 'Founder B. Elizabeth Rani, B.A. addressing the audience after receiving the State Leadership Award for dedicated grassroots social service.',
+      descTe: 'గ్రామీణ ప్రాంతాల్లో విశేష సేవలు అందించినందుకు ఉత్తమ నాయకత్వ పురస్కారం అందుకుంటూ ప్రసంగిస్తున్న బి. ఎలిజబెత్ రాణి, B.A. గారు.'
     },
     {
       id: 5,
@@ -97,7 +96,7 @@ export default function Gallery() {
       category: 'legal',
       titleEn: 'National Legal Services Day Rally — Kurnool District Court',
       titleTe: 'జాతీయ న్యాయ సేవా దినోత్సవం — జిల్లా కోర్టు, కర్నూలు',
-      descEn: 'Official legal awareness procession organized with District Legal Services Authority (DLSA) Kurnool, led by Principal District Judge and Founder Smt. Vennela.',
+      descEn: 'Official legal awareness procession organized with District Legal Services Authority (DLSA) Kurnool, led by Principal District Judge and Founder B. Elizabeth Rani, B.A.',
       descTe: 'కర్నూలు జిల్లా న్యాయ సేవా అధికార సంస్థ ఆధ్వర్యంలో జిల్లా కోర్టు భవనాల వద్ద నిర్వహించిన అధికారిక న్యాయ అవగాహన ర్యాలీ.'
     },
     {
@@ -189,7 +188,7 @@ export default function Gallery() {
       category: 'education',
       titleEn: 'Student Mentoring & Volunteer Academic Guidance',
       titleTe: 'విద్యార్థులకు వ్యక్తిగత మార్గదర్శకత్వం & బోధన',
-      descEn: 'Smt. Vennela and community volunteers providing dedicated subject mentoring and study kits to village school children.',
+      descEn: 'Founder B. Elizabeth Rani, B.A. and community volunteers providing dedicated subject mentoring and study kits to village school children.',
       descTe: 'గ్రామీణ పాఠశాల విద్యార్థులకు వ్యక్తిగతంగా పాఠాలు బోధిస్తూ, విద్యా సామగ్రిని అందజేస్తున్న దృశ్యం.'
     },
     {
@@ -303,8 +302,8 @@ export default function Gallery() {
       category: 'elderly',
       titleEn: 'Loving Senior Citizen Pension Assistance on Charpoy',
       titleTe: 'వృద్ధురాలి యోగక్షేమాలు & పింఛన్ నమోదు',
-      descEn: 'Smt. Vennela sitting alongside an elderly village grandmother on a charpoy reviewing pension documentation.',
-      descTe: 'మంచంపై కూర్చున్న వృద్ధురాలిని ఆప్యాయంగా పలకరించి ప్రభుత్వ పింఛన్ దరఖాస్తును నమోదు చేస్తున్న వెన్నెలా గారు.'
+      descEn: 'Founder B. Elizabeth Rani, B.A. sitting alongside an elderly village grandmother on a charpoy reviewing pension documentation.',
+      descTe: 'మంచంపై కూర్చున్న వృద్ధురాలిని ఆప్యాయంగా పలకరించి ప్రభుత్వ పింఛన్ దరఖాస్తును నమోదు చేస్తున్న బి. ఎలిజబెత్ రాణి, B.A. గారు.'
     },
     {
       id: 22,
@@ -313,7 +312,7 @@ export default function Gallery() {
       category: 'elderly',
       titleEn: 'Doorstep Senior Welfare Listening Session',
       titleTe: 'ఇంటి గుమ్మం వద్ద వృద్ధుల సమస్యల వినతి',
-      descEn: 'Smt. Vennela sitting on porch steps with village grandmother checking medical and social welfare needs.',
+      descEn: 'Founder B. Elizabeth Rani, B.A. sitting on porch steps with village grandmother checking medical and social welfare needs.',
       descTe: 'గ్రామంలోని ఇంటి మెట్లపై కూర్చుని వృద్ధురాలి ఆరోగ్య మరియు పింఛన్ సమస్యలను నమోదు చేస్తున్న దృశ్యం.'
     },
     {
@@ -391,8 +390,8 @@ export default function Gallery() {
       src: '/assets/images/real/vennela-elderly-welfare-survey.jpg',
       fallback: '/assets/images/real/program-elderly-care.jpg',
       category: 'elderly',
-      titleEn: 'Elder Welfare Documentation by Founder Smt. Vennela',
-      titleTe: 'శ్రీమతి వెన్నెలా గారిచే వృద్ధుల సంక్షేమ దరఖాస్తు నమోదు',
+      titleEn: 'Elder Welfare Documentation by Founder B. Elizabeth Rani, B.A.',
+      titleTe: 'బి. ఎలిజబెత్ రాణి, B.A. గారిచే వృద్ధుల సంక్షేమ దరఖాస్తు నమోదు',
       descEn: 'Documenting the medical history and destitute status of rural elders for direct society sanctuary admission.',
       descTe: 'ఆశ్రయం అవసరమైన నిరుపేద వృద్ధులను సంస్థ వృద్ధాశ్రమంలో చేర్చుకునేందుకు వివరాలు సేకరిస్తున్న దృశ్యం.'
     },
@@ -425,7 +424,7 @@ export default function Gallery() {
       category: 'women',
       titleEn: 'Rural Woman Tailoring & Enterprise Doorstep Check',
       titleTe: 'నీలి రంగు ఇంటి వద్ద మహిళా సర్వే',
-      descEn: 'Smt. Vennela conducting livelihood survey with rural woman in front of blue village dwelling.',
+      descEn: 'Founder B. Elizabeth Rani, B.A. conducting livelihood survey with rural woman in front of blue village dwelling.',
       descTe: 'నీలి రంగు గోడల ఇంటి వద్ద నిలబడిన మహిళకు స్వయం ఉపాధి మరియు టైలరింగ్ తోడ్పాటును వివరిస్తున్న దృశ్యం.'
     },
     {
@@ -507,8 +506,8 @@ export default function Gallery() {
       category: 'rural',
       titleEn: 'GPS Geotagged Fieldwork Verification in Gudipadu',
       titleTe: 'గుడిపాడు గ్రామంలో జీపీఎస్ జియో-ట్యాగ్డ్ క్షేత్ర సర్వే',
-      descEn: 'Founder Smt. Vennela conducting transparent, GPS-logged household surveys across village wards.',
-      descTe: 'పారదర్శకమైన సాంఘిక సేవల కోసం గుడిపాడు గ్రామంలో స్వయంగా ఇంటింటి సర్వే నిర్వహిస్తున్న వెన్నెలా గారు.'
+      descEn: 'Founder B. Elizabeth Rani, B.A. conducting transparent, GPS-logged household surveys across village wards.',
+      descTe: 'పారదర్శకమైన సాంఘిక సేవల కోసం గుడిపాడు గ్రామంలో స్వయంగా ఇంటింటి సర్వే నిర్వహిస్తున్న బి. ఎలిజబెత్ రాణి, B.A. గారు.'
     },
     {
       id: 42,
@@ -535,20 +534,20 @@ export default function Gallery() {
       src: '/assets/images/real/founder-smt-vennela-doorstep.jpg',
       fallback: '/assets/images/real/founder-smt-vennela.jpg',
       category: 'rural',
-      titleEn: 'Founder Smt. Vennela Listening to Village Mother at Doorstep',
-      titleTe: 'ఇంటి గుమ్మం వద్ద గ్రామీణ తల్లి వినతులను ఆలకిస్తున్న వెన్నెలా గారు',
+      titleEn: 'Founder B. Elizabeth Rani, B.A. Listening to Village Mother at Doorstep',
+      titleTe: 'ఇంటి గుమ్మం వద్ద గ్రామీణ తల్లి వినతులను ఆలకిస్తున్న బి. ఎలిజబెత్ రాణి, B.A. గారు',
       descEn: 'Direct engagement with rural women to understand their challenges with ration supplies, child schooling, and health.',
-      descTe: 'గ్రామీణ మహిళల కష్టాలను స్వయంగా వింటూ వారికి తగిన పరిష్కారాలను వివరిస్తున్న వెన్నెలా గారు.'
+      descTe: 'గ్రామీణ మహిళల కష్టాలను స్వయంగా వింటూ వారికి తగిన పరిష్కారాలను వివరిస్తున్న బి. ఎలిజబెత్ రాణి, B.A. గారు.'
     },
     {
       id: 45,
       src: '/assets/images/real/founder-smt-vennela.jpg',
       fallback: '/assets/images/real/founder-smt-vennela-doorstep.jpg',
       category: 'rural',
-      titleEn: 'Founder Smt. Vennela on Village Ground Survey',
-      titleTe: 'గ్రామాల్లో క్షేత్రస్థాయి పరిశీలనలో శ్రీమతి వెన్నెలా గారు',
+      titleEn: 'Founder B. Elizabeth Rani, B.A. on Village Ground Survey',
+      titleTe: 'గ్రామాల్లో క్షేత్రస్థాయి పరిశీలనలో బి. ఎలిజబెత్ రాణి, B.A. గారు',
       descEn: 'Walking through rural hamlets to ensure no destitute citizen is left behind in development initiatives.',
-      descTe: 'గ్రామాల్లోని మారుమూల వాడల్లో పర్యటిస్తూ నిరుపేదలకు తోడ్పాటు అందిస్తున్న వెన్నెలా గారు.'
+      descTe: 'గ్రామాల్లోని మారుమూల వాడల్లో పర్యటిస్తూ నిరుపేదలకు తోడ్పాటు అందిస్తున్న బి. ఎలిజబెత్ రాణి, B.A. గారు.'
     },
     {
       id: 46,
@@ -622,11 +621,6 @@ export default function Gallery() {
     }
   ];
 
-  const filteredItems =
-    activeFilter === 'all'
-      ? galleryItems
-      : galleryItems.filter((item) => item.category === activeFilter);
-
   return (
     <div className="bg-cream-100 text-charcoal-900 min-h-screen">
       {/* Header Banner */}
@@ -665,69 +659,28 @@ export default function Gallery() {
             </div>
             <div className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-gold-500/20 border border-gold-400/50 text-gold-300 text-xs font-bold shadow-lg">
               <Award className="w-4 h-4 text-gold-400" />
-              <span>{galleryItems.length} {isTelugu ? 'అసలైన ఫోటోలు ప్రదర్శించబడుతున్నాయి' : 'Authentic Field Photos'}</span>
+              <span>{galleryItems.length} {isTelugu ? 'అసలైన ఫోటోలు' : 'Authentic Field Photos'}</span>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Main Gallery Section */}
+      {/* Main Gallery Section - Direct display of all photos */}
       <section className="py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Category Filters */}
-        <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 mb-10">
-          {[
-            { id: 'all', label: isTelugu ? `అన్నీ (${galleryItems.length})` : `All Photos (${galleryItems.length})` },
-            { id: 'awards', label: isTelugu ? 'నాయకత్వ అవార్డులు (Awards)' : 'Awards & Honors' },
-            { id: 'legal', label: isTelugu ? 'జిల్లా కోర్టు న్యాయ సేవలు (DLSA)' : 'Court Legal Aid (DLSA)' },
-            { id: 'education', label: isTelugu ? 'పిల్లల విద్య (Education)' : 'Child Education' },
-            { id: 'food', label: isTelugu ? 'అన్నదానం (Food Support)' : 'Food Support' },
-            { id: 'elderly', label: isTelugu ? 'వృద్ధుల ఆదరణ (Elderly Care)' : 'Elderly Care' },
-            { id: 'women', label: isTelugu ? 'మహిళా సాధికారత (Women Skills)' : 'Women Empowerment' },
-            { id: 'rural', label: isTelugu ? 'గ్రామీణ వికాసం & సర్వే (Fieldwork)' : 'Rural Development' }
-          ].map((filter) => {
-            const count =
-              filter.id === 'all'
-                ? galleryItems.length
-                : galleryItems.filter((i) => i.category === filter.id).length;
-            return (
-              <button
-                key={filter.id}
-                onClick={() => setActiveFilter(filter.id)}
-                type="button"
-                className={`px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
-                  activeFilter === filter.id
-                    ? 'bg-forest-800 text-gold-400 shadow-md border border-gold-400/40 scale-105'
-                    : 'bg-white text-charcoal-700 hover:bg-forest-50 border border-forest-100 shadow-sm'
-                }`}
-              >
-                <span>{filter.label}</span>
-                {filter.id !== 'all' && (
-                  <span className={`ml-1.5 text-xs px-1.5 py-0.5 rounded-full ${
-                    activeFilter === filter.id ? 'bg-gold-500 text-forest-950 font-bold' : 'bg-forest-100 text-forest-800'
-                  }`}>
-                    {count}
-                  </span>
-                )}
-              </button>
-            );
-          })}
-        </div>
-
-        {/* Current Active Filter Counter Pill */}
-        <div className="flex items-center justify-between text-xs sm:text-sm text-charcoal-600 mb-6 px-1 border-b border-forest-100 pb-3">
+        <div className="flex items-center justify-between text-xs sm:text-sm text-charcoal-600 mb-8 px-1 border-b border-forest-100 pb-3">
           <span className="font-semibold text-forest-900">
             {isTelugu
-              ? `ప్రదర్శిస్తున్న చిత్రాలు: ${filteredItems.length} ఫోటోలు`
-              : `Displaying ${filteredItems.length} verified photographs`}
+              ? `మొత్తం చిత్రాలు: ${galleryItems.length} ఫోటోలు`
+              : `Showing all ${galleryItems.length} verified photographs`}
           </span>
           <span className="text-xs text-forest-700 bg-forest-50 px-2.5 py-1 rounded-full border border-forest-200">
             {isTelugu ? 'పూర్తి పరిమాణంలో వీక్షించేందుకు ఫోటోపై క్లిక్ చేయండి' : 'Click any photo to view full resolution'}
           </span>
         </div>
 
-        {/* Responsive Photo Grid (Showing ALL Authentic Images) */}
+        {/* Responsive Photo Grid (Showing ALL Authentic Images Directly) */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-          {filteredItems.map((item) => (
+          {galleryItems.map((item) => (
             <div
               key={item.id}
               onClick={() => setActiveModalItem(item)}
@@ -861,28 +814,22 @@ export default function Gallery() {
           </div>
         )}
 
-        {/* CTA to Contribute or Volunteer */}
+        {/* Volunteer & Community Connect CTA */}
         <div className="mt-20 bg-forest-900 rounded-3xl p-8 sm:p-12 text-white text-center space-y-6">
           <h3 className={`text-2xl sm:text-4xl font-bold text-cream-100 ${isTelugu ? 'font-telugu' : 'font-display'}`}>
-            {isTelugu ? 'ఈ వాస్తవ సేవా ప్రయాణంలో మీరూ భాగస్వామ్యం అవ్వండి' : 'Support Our Verified Grassroots Mission'}
+            {isTelugu ? 'ఈ వాస్తవ సేవా ప్రయాణంలో మీరూ భాగస్వామ్యం అవ్వండి' : 'Join Our Verified Grassroots Mission'}
           </h3>
           <p className="text-sm sm:text-base text-forest-200 max-w-2xl mx-auto">
             {isTelugu
-              ? 'ప్రతి విరాళం నేరుగా ఆంధ్రప్రదేశ్‌లోని నిరుపేద పిల్లల చదువుకు, అన్నదానానికి, వృద్ధులకు మరియు మహిళా సాధికారతకు ఉపయోగించబడుతుంది.'
-              : 'Every contribution translates directly into meals for destitute elders, tailoring kits for rural women, and books for village students.'}
+              ? 'క్షేత్రస్థాయి సేవా కార్యక్రమాల్లో పాల్గొనడానికి మరియు సమాజ మార్పులో భాగస్వాములు కావడానికి మమ్మల్ని సంప్రదించండి.'
+              : 'Connect with us to participate in grassroots community initiatives, volunteering, and local empowerment programs.'}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <Link
-              to="/donate"
-              className="px-8 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-forest-950 font-bold text-sm shadow-lg transition-transform hover:scale-105"
-            >
-              {t('header.donate')}
-            </Link>
-            <Link
               to="/contact"
-              className="px-8 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-cream-100 font-semibold text-sm border border-white/20 transition-colors inline-flex items-center gap-2"
+              className="px-8 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-forest-950 font-bold text-sm shadow-lg transition-transform hover:scale-105 inline-flex items-center gap-2"
             >
-              <span>{t('hero.cta_volunteer')}</span>
+              <span>{isTelugu ? 'మమ్మల్ని సంప్రదించండి' : 'Contact Our Team'}</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>

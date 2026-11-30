@@ -2,7 +2,6 @@ import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import ProgramSubNav from '../components/ProgramSubNav';
 import {
-  Heart,
   CheckCircle2,
   Phone,
   ArrowRight,
@@ -164,41 +163,43 @@ export default function ElderlyCare() {
 
           <div className="p-8 rounded-3xl bg-white border border-forest-100 shadow-sm space-y-4">
             <h3 className="text-xl font-bold text-forest-950 font-display">
-              {isTelugu ? 'ఒక వృద్ధుడి నెలవారీ సంరక్షణ స్పాన్సర్‌షిప్' : 'Sponsor an Elder’s Monthly Care'}
+              {isTelugu ? 'వృద్ధుల సంరక్షణలో మీ సహకారం' : 'Elderly Care & Community Support'}
             </h3>
             <p className="text-sm text-charcoal-600 leading-relaxed">
               {isTelugu
-                ? 'రూ. 1,200 విరాళంతో ఒక వృద్ధుడికి నెల రోజులకు సరిపడా బీపీ, షుగర్ మందులు మరియు వైద్య తనిఖీలను సమకూర్చవచ్చు. రూ. 3,000 తో ఒక వృద్ధుడి పూర్తి నెలవారీ వసతి, భోజనం సమకూర్చవచ్చు.'
-                : '₹1,200 sponsors essential monthly geriatric medicines, health tests, and special dietary care for one resident. ₹3,000 sponsors complete monthly food, shelter and medical care.'}
+                ? 'వృద్ధుల ఆశ్రమాన్ని సందర్శించడానికి, వారితో సమయం గడపడానికి లేదా వృద్ధుల సంక్షేమ కార్యక్రమాలలో భాగస్వాములు కావడానికి మమ్మల్ని సంప్రదించండి.'
+                : 'Connect with our team to visit our senior care facility, spend time with the elderly residents, or support elderly welfare activities.'}
             </p>
             <div className="pt-2">
               <Link
-                to="/donate"
+                to="/contact"
                 className="inline-flex items-center gap-2 text-sm font-bold text-forest-800 hover:text-gold-600 transition-colors cursor-pointer"
               >
-                <span>{isTelugu ? 'స్పాన్సర్‌షిప్ అందించండి' : 'Sponsor An Elder Now'}</span>
+                <span>{isTelugu ? 'మమ్మల్ని సంప్రదించండి' : 'Connect With Us'}</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
           </div>
         </div>
 
-        {/* CTA */}
+        {/* Community Visit / Volunteer CTA */}
         <div className="bg-gradient-to-r from-forest-900 to-forest-800 rounded-3xl p-8 sm:p-12 text-white text-center space-y-6 shadow-xl">
-          <Heart className="w-12 h-12 text-gold-400 mx-auto fill-gold-400" />
+          <HomeIcon className="w-12 h-12 text-gold-400 mx-auto" />
           <h3 className={`text-2xl sm:text-4xl font-bold text-cream-100 ${isTelugu ? 'font-telugu' : 'font-display'}`}>
-            {isTelugu ? 'వారి కళ్లలో ఆనందాన్ని నింపేందుకు చేయూతనివ్వండి' : 'Bring a Smile to an Elder\'s Eyes'}
+            {isTelugu ? 'వారి కళ్లలో ఆనందాన్ని నింపేందుకు మాతో చేరండి' : 'Bring Warmth and Care to Our Elders'}
           </h3>
-          <p className="text-sm text-forest-200 max-w-2xl mx-auto">
-            {t('donate_cta.desc')}
+          <p className="text-sm text-forest-200 max-w-2xl mx-auto leading-relaxed">
+            {isTelugu
+              ? 'మా వృద్ధాశ్రమానికి వచ్చి పెద్దల ఆశీర్వాదం తీసుకోవడానికి మరియు మీ సమయాన్ని వెచ్చించి వారికి సాంత్వన చేకూర్చడానికి సంప్రదించండి.'
+              : 'Visit our senior home in Andhra Pradesh, meet our elders, and join hands in ensuring their dignity, love, and healthcare.'}
           </p>
           <div className="pt-2">
             <Link
-              to="/donate"
+              to="/contact"
               className="px-8 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-forest-950 font-bold text-sm shadow-lg transition-transform hover:scale-105 inline-flex items-center gap-2 cursor-pointer"
             >
-              <Heart className="w-4 h-4 fill-forest-950" />
-              <span>{t('header.donate')}</span>
+              <span>{isTelugu ? 'సందర్శించండి / సంప్రదించండి' : 'Visit / Contact Us'}</span>
+              <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
         </div>

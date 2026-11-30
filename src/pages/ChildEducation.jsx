@@ -2,12 +2,12 @@ import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import ProgramSubNav from '../components/ProgramSubNav';
 import {
-  Heart,
   CheckCircle2,
   ShieldAlert,
   GraduationCap,
   MapPin,
-  Camera
+  Camera,
+  ArrowRight
 } from 'lucide-react';
 
 export default function ChildEducation() {
@@ -115,7 +115,7 @@ export default function ChildEducation() {
             <div className="rounded-2xl overflow-hidden bg-white shadow-md border border-forest-100 aspect-[4/3] group relative">
               <img
                 src="/assets/images/real/child-education-student-mentoring.jpg"
-                alt="Smt. Vennela and volunteers mentoring school students"
+                alt="Founder B. Elizabeth Rani, B.A. and volunteers mentoring school students"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-forest-950/80 via-transparent to-transparent flex items-end p-4">
@@ -190,29 +190,24 @@ export default function ChildEducation() {
           </p>
         </div>
 
-        {/* Donation Action Card */}
+        {/* Volunteer / Community Action Card */}
         <div className="bg-gradient-to-r from-forest-900 to-forest-800 rounded-3xl p-8 sm:p-12 text-white text-center space-y-6 shadow-xl">
-          <Heart className="w-12 h-12 text-gold-400 mx-auto fill-gold-400" />
+          <GraduationCap className="w-12 h-12 text-gold-400 mx-auto" />
           <h3 className={`text-2xl sm:text-4xl font-bold text-cream-100 ${isTelugu ? 'font-telugu' : 'font-display'}`}>
-            {isTelugu ? 'ఒక బిడ్డ చదువుకు భరోసా ఇవ్వండి' : 'Support a Child’s Dream of Education'}
+            {isTelugu ? 'పిల్లల విద్యలో భాగస్వాములు అవ్వండి' : 'Empower a Child Through Education'}
           </h3>
-          <p className="text-sm sm:text-base text-forest-200 max-w-2xl mx-auto">
+          <p className="text-sm sm:text-base text-forest-200 max-w-2xl mx-auto leading-relaxed">
             {isTelugu
-              ? 'రూ. 500 సహాయంతో ఒక విద్యార్థికి విద్యా సామగ్రి, బ్యాగ్ అందించవచ్చు. రూ. 1,000 తో మూడు నెలల ట్యూషన్ సదుపాయం కల్పించవచ్చు.'
-              : 'A contribution of ₹500 provides an entire annual school kit and notebooks for a village student. ₹1,000 supports dedicated after-school coaching.'}
+              ? 'గ్రామీణ ప్రాంత విద్యార్థులకు ఉచిత ట్యూషన్లు, మార్గదర్శకత్వం అందించడానికి మరియు మా సేవా ప్రయాణంలో భాగస్వాములు కావడానికి మమ్మల్ని సంప్రదించండి.'
+              : 'Join our educational outreach by volunteering as an evening tutor, mentoring village students, or collaborating with our education centers.'}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
-              to="/donate"
-              className="px-8 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-forest-950 font-bold text-sm shadow-lg transition-transform hover:scale-105"
-            >
-              {t('header.donate')}
-            </Link>
-            <Link
               to="/contact"
-              className="px-8 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-cream-100 font-semibold text-sm border border-white/20 transition-colors"
+              className="px-8 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-forest-950 font-bold text-sm shadow-lg transition-transform hover:scale-105 inline-flex items-center gap-2"
             >
-              {isTelugu ? 'టీచర్‌గా వాలంటీర్ అవ్వండి' : 'Volunteer as a Teacher'}
+              <span>{isTelugu ? 'టీచర్‌గా వాలంటీర్ అవ్వండి / సంప్రదించండి' : 'Volunteer / Contact Us'}</span>
+              <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
         </div>

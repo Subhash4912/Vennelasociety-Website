@@ -6,7 +6,6 @@ import {
   Home,
   Sparkles,
   Trees,
-  Star,
   Compass
 } from 'lucide-react';
 
@@ -45,11 +44,6 @@ export default function ProgramSubNav() {
       to: '/programs/rural-development',
       label: isTelugu ? 'గ్రామీణ వికాసం' : 'Rural Development',
       icon: Trees
-    },
-    {
-      to: '/success-stories',
-      label: isTelugu ? 'విజయ గాథలు' : 'Success Stories',
-      icon: Star
     }
   ];
 

@@ -86,9 +86,14 @@ export default function Contact() {
           {/* Left Column: Direct Contact Details & Visiting Hours */}
           <div className="lg:col-span-5 space-y-8">
             <div className="bg-white p-8 sm:p-10 rounded-3xl border border-forest-100 shadow-xl space-y-6">
-              <h2 className="text-2xl font-bold text-forest-950 font-display">
-                {t('contact_page.contact_info_title')}
-              </h2>
+              <div className="flex items-center justify-between pb-2 border-b border-forest-100">
+                <h2 className="text-2xl font-bold text-forest-950 font-display">
+                  {t('contact_page.contact_info_title')}
+                </h2>
+                <span className="text-xs font-bold text-forest-900 bg-gold-400/20 px-3 py-1 rounded-full border border-gold-400/40">
+                  {isTelugu ? 'వ్యవస్థాపకురాలు: బి. ఎలిజబెత్ రాణి, B.A.' : 'Founder: B. Elizabeth Rani, B.A.'}
+                </span>
+              </div>
 
               <div className="space-y-4 text-sm text-charcoal-700">
                 <div className="flex items-start gap-3 p-3.5 rounded-2xl bg-forest-50/70 border border-forest-100">
@@ -97,7 +102,7 @@ export default function Contact() {
                     <span className="font-bold text-forest-950 block text-xs uppercase tracking-wider">
                       {t('contact_page.address_label')}
                     </span>
-                    <span className="leading-relaxed mt-0.5 block">
+                    <span className="leading-relaxed mt-0.5 block font-medium">
                       {t('contact_page.address_value')}
                     </span>
                   </div>
@@ -109,9 +114,15 @@ export default function Contact() {
                     <span className="font-bold text-forest-950 block text-xs uppercase tracking-wider">
                       {t('contact_page.phone_label')}
                     </span>
-                    <a href="tel:+919703644225" className="text-forest-900 font-semibold hover:text-gold-600 transition-colors">
-                      {t('contact_page.phone_value')}
-                    </a>
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1 mt-0.5">
+                      <a href="tel:+919703644225" className="text-forest-900 font-bold hover:text-gold-600 transition-colors">
+                        +91 97036 44225
+                      </a>
+                      <span className="text-gray-400 font-normal">/</span>
+                      <a href="tel:+916305290228" className="text-forest-900 font-bold hover:text-gold-600 transition-colors">
+                        +91 63052 90228
+                      </a>
+                    </div>
                   </div>
                 </div>
 
@@ -139,7 +150,7 @@ export default function Contact() {
                       rel="noopener noreferrer"
                       className="text-emerald-900 font-semibold hover:underline"
                     >
-                      {t('contact_page.whatsapp_value')} (Click to Chat)
+                      +91 97036 44225 (Click to Chat)
                     </a>
                   </div>
                 </div>
@@ -288,7 +299,7 @@ export default function Contact() {
                         onChange={(e) =>
                           setContactForm({ ...contactForm, subject: e.target.value })
                         }
-                        placeholder={isTelugu ? 'సహాయం / విచారణ' : 'Donation inquiry / Old Age Home visit'}
+                        placeholder={isTelugu ? 'సహాయం / విచారణ' : 'Volunteering / Old Age Home visit'}
                         className="w-full px-4 py-3 rounded-xl bg-cream-50 border border-forest-200 text-sm focus:outline-none focus:ring-2 focus:ring-forest-800"
                       />
                     </div>

@@ -8,8 +8,7 @@ import {
   Sparkles,
   Trees,
   ShieldCheck,
-  ArrowRight,
-  Heart
+  ArrowRight
 } from 'lucide-react';
 import ScrollRevealText from '../components/ScrollRevealText';
 
@@ -176,28 +175,25 @@ export default function Programs() {
         </div>
       </section>
 
-      {/* Direct Impact CTA */}
+      {/* Community Connect CTA */}
       <section className="bg-forest-900 text-white py-16">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
-          <Heart className="w-12 h-12 text-gold-400 mx-auto fill-gold-400" />
+          <Sparkles className="w-12 h-12 text-gold-400 mx-auto" />
           <h2 className={`text-2xl sm:text-4xl font-bold text-cream-100 ${isTelugu ? 'font-telugu' : 'font-display'}`}>
             {isTelugu ? 'మా సేవా కార్యక్రమాల్లో మీరు భాగస్వాములు అవ్వండి' : 'Partner With Us in Transforming Rural Lives'}
           </h2>
-          <p className="text-base text-forest-200 max-w-2xl mx-auto">
-            {t('donate_cta.desc')}
+          <p className="text-base text-forest-200 max-w-2xl mx-auto leading-relaxed">
+            {isTelugu
+              ? 'ఆంధ్రప్రదేశ్‌లోని గ్రామాల్లో నిరుపేదల అభ్యున్నతి మరియు సేవా కార్యక్రమాలలో భాగస్వాములు కావడానికి మమ్మల్ని సంప్రదించండి.'
+              : 'Reach out to collaborate, volunteer, or support our community initiatives across Andhra Pradesh.'}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <Link
-              to="/donate"
-              className="px-8 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-forest-950 font-bold text-sm shadow-lg transition-transform hover:scale-105"
-            >
-              {t('header.donate')}
-            </Link>
-            <Link
               to="/contact"
-              className="px-8 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-cream-100 font-semibold text-sm border border-white/20 transition-colors"
+              className="px-8 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-forest-950 font-bold text-sm shadow-lg transition-transform hover:scale-105 inline-flex items-center gap-2"
             >
-              {t('hero.cta_volunteer')}
+              <span>{isTelugu ? 'మమ్మల్ని సంప్రదించండి' : 'Contact Our Team'}</span>
+              <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
         </div>

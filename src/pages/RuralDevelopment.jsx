@@ -7,9 +7,9 @@ import {
   Sun,
   CheckCircle2,
   Users,
-  Heart,
   MapPin,
-  Camera
+  Camera,
+  ArrowRight
 } from 'lucide-react';
 
 export default function RuralDevelopment() {
@@ -186,28 +186,24 @@ export default function RuralDevelopment() {
           </div>
         </div>
 
-        {/* Action */}
+        {/* Community Outreach & Volunteer Action */}
         <div className="bg-gradient-to-r from-forest-900 to-forest-800 rounded-3xl p-8 sm:p-12 text-white text-center space-y-6 shadow-xl">
           <Trees className="w-12 h-12 text-gold-400 mx-auto" />
           <h3 className={`text-2xl sm:text-4xl font-bold text-cream-100 ${isTelugu ? 'font-telugu' : 'font-display'}`}>
             {isTelugu ? 'గ్రామీణ వికాసంలో చేయి కలపండి' : 'Join Hands in Village Development'}
           </h3>
-          <p className="text-sm text-forest-200 max-w-2xl mx-auto">
-            {t('donate_cta.desc')}
+          <p className="text-sm text-forest-200 max-w-2xl mx-auto leading-relaxed">
+            {isTelugu
+              ? 'గ్రామాల్లో తాగునీరు, పారిశుధ్యం, మరియు సామాజిక అవగాహన కార్యక్రమాలలో మాతో కలిసి పనిచేయడానికి సంప్రదించండి.'
+              : 'Collaborate with Vennela Society on rural drinking water, sanitation awareness, and grassroots community upliftment projects.'}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <Link
-              to="/donate"
+              to="/contact"
               className="px-8 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-forest-950 font-bold text-sm shadow-lg transition-transform hover:scale-105 inline-flex items-center gap-2 cursor-pointer"
             >
-              <Heart className="w-4 h-4 fill-forest-950" />
-              <span>{t('header.donate')}</span>
-            </Link>
-            <Link
-              to="/contact"
-              className="px-8 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-cream-100 font-semibold text-sm border border-white/20 transition-colors cursor-pointer"
-            >
-              {t('hero.cta_volunteer')}
+              <span>{isTelugu ? 'మమ్మల్ని సంప్రదించండి' : 'Contact Our Team'}</span>
+              <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
         </div>

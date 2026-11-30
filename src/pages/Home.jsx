@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { gsap } from 'gsap';
 import {
-  Heart,
   ArrowRight,
   BookOpen,
   Home as HomeIcon,
@@ -17,8 +16,6 @@ import {
   Award,
   Eye,
   X,
-  Copy,
-  Check,
   Utensils,
   GraduationCap,
   Phone
@@ -67,7 +64,7 @@ const heroSlides = [
     badgeTe: 'సౌత్ ఇండియా అవార్డ్స్ 2025',
     titleEn: 'Maksh Global Foundation South India Awards Presentation',
     titleTe: 'మాక్ష్ గ్లోబల్ ఫౌండేషన్ సౌత్ ఇండియా అవార్డ్స్ ప్రతిష్టాత్మక గౌరవం',
-    descEn: 'Smt. Vennela receiving the prestigious Kamadhenu golden memento and official citation honoring humanitarian grassroots impact.',
+    descEn: 'Founder B. Elizabeth Rani, B.A. receiving the prestigious Kamadhenu golden memento and official citation honoring humanitarian grassroots impact.',
     descTe: 'నిరుపేదల అభ్యున్నతికి చేసిన విశేష సేవలకు గాను కామధేను బంగారు జ్ఞాపికతో సత్కరించిన మాక్ష్ గ్లోబల్ ఫౌండేషన్.'
   },
   {
@@ -98,8 +95,8 @@ const heroSlides = [
     fallback: '/assets/images/real/vennela-founder.jpeg',
     badgeEn: 'Visionary Grassroots Leadership',
     badgeTe: 'సేవా తత్పరత & దార్శనికత',
-    titleEn: 'Founder Smt. Vennela Addressing the Gathering',
-    titleTe: 'వేదికపై ఆలోచింపజేసే సందేశాన్ని అందించిన శ్రీమతి వెన్నెలా గారు',
+    titleEn: 'Founder B. Elizabeth Rani, B.A. Addressing the Gathering',
+    titleTe: 'వేదికపై ఆలోచింపజేసే సందేశాన్ని అందించిన వ్యవస్థాపకురాలు బి. ఎలిజబెత్ రాణి, B.A.',
     descEn: 'Sharing our frontline mission to feed the hungry, educate vulnerable children, and uplift rural families in dignity.',
     descTe: 'ఆకలి తీర్చడం, నిరుపేద పిల్లలకు విద్యనందించడం, మహిళలకు స్వయం ఉపాధి కల్పించడమే తమ జీవిత లక్ష్యమని వెల్లడి.'
   }
@@ -146,12 +143,12 @@ export default function Home() {
     }
   }, []);
 
-  // Rotate background image automatically every 2 seconds
+  // Rotate background image automatically every 4 seconds
   useEffect(() => {
     if (isHeroHovered) return;
     const rotateTimer = setInterval(() => {
       setCurrentHeroSlide((prev) => (prev + 1) % heroSlides.length);
-    }, 2000);
+    }, 4000);
     return () => clearInterval(rotateTimer);
   }, [isHeroHovered]);
 
@@ -181,13 +178,13 @@ export default function Home() {
       );
     }
 
-    // 3. GSAP 2-second luxury progress line countdown (inspired by top global NGO sites)
+    // 3. GSAP 4-second luxury progress line countdown (inspired by top global NGO sites)
     if (progressBarRef.current) {
       gsap.killTweensOf(progressBarRef.current);
       gsap.fromTo(
         progressBarRef.current,
         { scaleX: 0 },
-        { scaleX: 1, duration: 2, ease: 'none', transformOrigin: 'left center' }
+        { scaleX: 1, duration: 4, ease: 'none', transformOrigin: 'left center' }
       );
     }
   }, [currentHeroSlide]);
@@ -223,15 +220,6 @@ export default function Home() {
   // Gallery filter state & lightbox modal
   const [activeGalleryFilter, setActiveGalleryFilter] = useState('all');
   const [selectedImage, setSelectedImage] = useState(null);
-
-  // UPI Copy feedback state
-  const [copiedUpi, setCopiedUpi] = useState(false);
-
-  const handleCopyUpi = () => {
-    navigator.clipboard.writeText('venneladevsociety@upi');
-    setCopiedUpi(true);
-    setTimeout(() => setCopiedUpi(false), 2500);
-  };
 
   // 6 Core Program Cards with verified real field photographs
   const programCards = [
@@ -305,43 +293,6 @@ export default function Home() {
     }
   ];
 
-  // Authentic Success Stories with verified photographs
-  const successStories = [
-    {
-      id: 1,
-      name: t('stories.story1_name'),
-      role: t('stories.story1_role'),
-      quote: t('stories.story1_quote'),
-      image: '/assets/images/real/story-women-empowerment.jpg',
-      fallback: '/assets/images/real/gudipadu-village-blue-house.jpg',
-      tagEn: 'Livelihood Restored',
-      tagTe: 'స్వయం ఉపాధి విజయం',
-      location: 'Andhra Pradesh'
-    },
-    {
-      id: 2,
-      name: t('stories.story2_name'),
-      role: t('stories.story2_role'),
-      quote: t('stories.story2_quote'),
-      image: '/assets/images/real/program-child-education.jpg',
-      fallback: '/assets/images/real/child-education-hero.jpg',
-      tagEn: 'Class Topper',
-      tagTe: 'పాఠశాలలో అగ్రస్థానం',
-      location: 'Andhra Pradesh'
-    },
-    {
-      id: 3,
-      name: t('stories.story3_name'),
-      role: t('stories.story3_role'),
-      quote: t('stories.story3_quote'),
-      image: '/assets/images/real/story-elderly-pension.jpg',
-      fallback: '/assets/images/real/gudipadu-village-elder-porch.jpg',
-      tagEn: 'Dignity in Senior Years',
-      tagTe: 'గౌరవప్రదమైన వృద్ధాప్యం',
-      location: 'Andhra Pradesh'
-    }
-  ];
-
   // Authentic Gallery items backed by verified real field action & leadership awards
   const galleryItems = [
     {
@@ -351,7 +302,7 @@ export default function Home() {
       category: 'awards',
       titleEn: 'Maksh Global Foundation South India Awards Presentation',
       titleTe: 'మాక్ష్ గ్లోబల్ ఫౌండేషన్ సౌత్ ఇండియా అవార్డ్స్ ప్రదానం',
-      descEn: 'Smt. Vennela receiving the Kamadhenu golden memento honoring dedicated humanitarian service in Andhra Pradesh.',
+      descEn: 'Founder B. Elizabeth Rani, B.A. receiving the Kamadhenu golden memento honoring dedicated humanitarian service in Andhra Pradesh.',
       descTe: 'ఆంధ్రప్రదేశ్‌లో నిరుపేదల అభ్యున్నతికి చేసిన విశేష సేవలకు గాను కామధేను బంగారు జ్ఞాపికతో సత్కారం.'
     },
     {
@@ -371,8 +322,8 @@ export default function Home() {
       category: 'women',
       titleEn: 'Women Self-Help Group Leadership Assembly',
       titleTe: 'మహిళా స్వయం సహాయక సంఘాల సమావేశం',
-      descEn: 'Founder Smt. Vennela and village women leaders holding micro-enterprise and savings coordination meeting.',
-      descTe: 'వెన్నెలా గారు మరియు గ్రామీణ మహిళా సంఘాల నాయకురాళ్ళు నిర్వహించిన పొదుపు సంఘాల సమీక్ష.'
+      descEn: 'Founder B. Elizabeth Rani, B.A. and village women leaders holding micro-enterprise and savings coordination meeting.',
+      descTe: 'బి. ఎలిజబెత్ రాణి, B.A. గారు మరియు గ్రామీణ మహిళా సంఘాల నాయకురాళ్ళు నిర్వహించిన పొదుపు సంఘాల సమీక్ష.'
     },
     {
       id: 4,
@@ -381,7 +332,7 @@ export default function Home() {
       category: 'elderly',
       titleEn: 'Loving Senior Citizen Pension Assistance',
       titleTe: 'వృద్ధాప్య పింఛన్ & సంక్షేమ సహాయం',
-      descEn: 'Smt. Vennela sitting with senior village grandmother on charpoy reviewing pension documentation.',
+      descEn: 'Founder B. Elizabeth Rani, B.A. sitting with senior village grandmother on charpoy reviewing pension documentation.',
       descTe: 'వృద్ధురాలిని కలిసి ఆప్యాయంగా యోగక్షేమాలు తెలుసుకుంటూ ప్రభుత్వ పింఛన్ దరఖాస్తును నమోదు చేస్తున్న దృశ్యం.'
     },
     {
@@ -461,7 +412,7 @@ export default function Home() {
       category: 'elderly',
       titleEn: 'Doorstep Senior Welfare Listening Session',
       titleTe: 'ఇంటి గుమ్మం వద్ద వృద్ధుల సమస్యల వినతి',
-      descEn: 'Smt. Vennela sitting on porch steps with village grandmother checking medical and social welfare needs.',
+      descEn: 'Founder B. Elizabeth Rani, B.A. sitting on porch steps with village grandmother checking medical and social welfare needs.',
       descTe: 'గ్రామంలోని ఇంటి మెట్లపై కూర్చుని వృద్ధురాలి ఆరోగ్య మరియు పింఛన్ సమస్యలను నమోదు చేస్తున్న దృశ్యం.'
     }
   ];
@@ -476,18 +427,18 @@ export default function Home() {
       {/* ========================================================
           A. FULL-SCREEN HERO SECTION: CINEMATIC 2-SECOND BACKGROUND ROTATION
           - Static foreground content (heading, motto, buttons stay firmly in place)
-          - Background images rotate automatically every 2 seconds with smooth crossfade
-          - Maximum image brightness & clarity with object-top (no faces cut)
+          - Background images rotate automatically every 4 seconds with smooth crossfade
+          - Maximum image brightness & clarity with full photograph visibility (zero people cut)
       ======================================================== */}
       <section
-        className="relative w-full h-[62vh] min-h-[440px] max-h-[600px] sm:h-[88vh] lg:h-[90vh] sm:min-h-[580px] sm:max-h-[920px] overflow-hidden bg-forest-950 text-white select-none"
+        className="relative w-full h-[65vh] min-h-[460px] max-h-[620px] sm:h-[88vh] lg:h-[90vh] sm:min-h-[580px] sm:max-h-[920px] overflow-hidden bg-forest-950 text-white select-none"
         onMouseEnter={() => setIsHeroHovered(true)}
         onMouseLeave={() => setIsHeroHovered(false)}
         onTouchStart={handleTouchStart}
         onTouchMove={handleTouchMove}
         onTouchEnd={handleTouchEnd}
       >
-        {/* Luxury Top Animated 2-Second Progress Bar (GSAP-driven like charity: water & UNICEF) */}
+        {/* Luxury Top Animated 4-Second Progress Bar (GSAP-driven like charity: water & UNICEF) */}
         <div className="absolute top-0 inset-x-0 h-1 bg-white/10 z-30 pointer-events-none">
           <div
             ref={progressBarRef}
@@ -513,24 +464,26 @@ export default function Home() {
                   fallback={slide.fallback}
                   alt=""
                   aria-hidden="true"
-                  className="sm:hidden absolute inset-0 w-full h-full object-cover blur-xl opacity-75 scale-105 pointer-events-none filter brightness-135 saturate-125"
+                  className="sm:hidden absolute inset-0 w-full h-full object-cover blur-2xl opacity-60 scale-110 pointer-events-none filter brightness-125 saturate-125"
                   loading={index === 0 ? 'eager' : 'lazy'}
                 />
 
-                {/* Full Photograph: on mobile, object-contain object-center renders 100% of the image width so ALL people from left to right on stage/rally are completely visible with ZERO cropping */}
-                <SafeImage
-                  src={slide.image}
-                  fallback={slide.fallback}
-                  alt={isTelugu ? slide.titleTe : slide.titleEn}
-                  className="relative z-10 w-full h-full object-contain object-center sm:object-cover sm:object-top filter brightness-[1.20] contrast-[1.05] saturate-[1.12] drop-shadow-2xl"
-                  loading={index === 0 ? 'eager' : 'lazy'}
-                />
+                {/* Full Photograph: on mobile, h-[58%] object-contain object-top renders 100% of the image edge-to-edge so ALL people from left to right are completely visible with ZERO cropping */}
+                <div className="relative z-10 w-full h-[58%] sm:h-full flex items-start justify-center pt-1 sm:pt-0">
+                  <SafeImage
+                    src={slide.image}
+                    fallback={slide.fallback}
+                    alt={isTelugu ? slide.titleTe : slide.titleEn}
+                    className="w-full h-full object-contain sm:object-cover sm:object-top filter brightness-[1.18] contrast-[1.05] saturate-[1.10] drop-shadow-2xl"
+                    loading={index === 0 ? 'eager' : 'lazy'}
+                  />
+                </div>
               </div>
             );
           })}
 
-          {/* Ultra-gentle bottom scrim: keeps text 100% readable while letting 92%+ of photos shine with maximum brightness & clarity */}
-          <div className="absolute inset-x-0 bottom-0 h-16 sm:h-28 bg-gradient-to-t from-black/45 via-black/10 to-transparent pointer-events-none z-10" />
+          {/* Gentle gradient on mobile blending photo into dark forest background for title & CTA */}
+          <div className="absolute inset-x-0 bottom-0 h-44 sm:h-28 bg-gradient-to-t from-forest-950 via-forest-950/85 sm:via-black/10 to-transparent pointer-events-none z-10" />
         </div>
 
         {/* Glassmorphic Left & Right Navigation Arrows (Hidden on mobile to keep photos 100% full) */}
@@ -569,11 +522,11 @@ export default function Home() {
           {/* Action Buttons: High-contrast, bright, tactile & sleek */}
           <div ref={heroActionsRef} className="flex items-center gap-2.5 sm:gap-3.5 pt-0.5 sm:pt-1">
             <Link
-              to="/donate"
+              to="/contact"
               className="btn-press inline-flex items-center gap-1.5 sm:gap-2 px-5 py-2.5 sm:px-8 sm:py-3.5 rounded-full bg-gradient-to-r from-amber-400 via-gold-400 to-amber-500 hover:from-amber-300 hover:to-gold-400 text-forest-950 font-black text-xs sm:text-base shadow-xl shadow-amber-500/35 hover:scale-105 transition-all cursor-pointer"
             >
-              <Heart className="w-3.5 h-3.5 sm:w-5 sm:h-5 fill-forest-950 text-forest-950" />
-              <span>{t('hero.cta_donate')}</span>
+              <span>{t('hero.cta_volunteer')}</span>
+              <ArrowRight className="w-3.5 h-3.5 sm:w-5 sm:h-5 text-forest-950" />
             </Link>
 
             <a
@@ -736,10 +689,10 @@ export default function Home() {
                     </Link>
 
                     <Link
-                      to="/donate"
-                      className="btn-press text-xs font-semibold px-3.5 py-1.5 rounded-full bg-gold-500/15 text-forest-950 hover:bg-gold-500 transition-colors"
+                      to={prog.link}
+                      className="btn-press text-xs font-semibold px-3.5 py-1.5 rounded-full bg-forest-100 text-forest-900 hover:bg-forest-800 hover:text-white transition-colors"
                     >
-                      {t('header.donate')}
+                      {isTelugu ? 'వివరాలు' : 'Details'}
                     </Link>
                   </div>
                 </div>
@@ -778,7 +731,7 @@ export default function Home() {
                     <SafeImage
                       src="/assets/images/logo/vennela-founder.jpeg"
                       fallback="/assets/images/real/vennela-founder.jpeg"
-                      alt="Smt. Vennela, Founder of Vennela Rural & Urban Development Society, Adoni & Best Leadership Awardee"
+                      alt="B. Elizabeth Rani, B.A., Founder of Vennela Rural & Urban Development Society, Adoni & Best Leadership Awardee"
                       className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700 filter brightness-[1.10] contrast-[1.03]"
                       loading="lazy"
                     />
@@ -799,10 +752,10 @@ export default function Home() {
                         {t('founder.role')}
                       </span>
                       <h3 className="text-2xl sm:text-3xl font-bold font-display text-white drop-shadow-md">
-                        {isTelugu ? 'శ్రీమతి వెన్నెలా' : 'Smt. Vennela'}
+                        {isTelugu ? 'శ్రీమతి బి. ఎలిజబెత్ రాణి, B.A.' : 'B. Elizabeth Rani, B.A.'}
                       </h3>
                       <p className="text-xs sm:text-sm text-gold-200 mt-1 font-medium">
-                        {isTelugu ? 'వ్యవస్థాపకురాలు & సామాజిక నాయకురాలు • ఆంధ్రప్రదేశ్' : 'Founder & Grassroots Social Leader • Andhra Pradesh'}
+                        {isTelugu ? 'వ్యవస్థాపకురాలు & సామాజిక నాయకురాలు • ఆంధ్రప్రదేశ్' : 'Founder & Grassroots Social Worker • Andhra Pradesh'}
                       </p>
                     </div>
                   </div>
@@ -963,80 +916,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ========================================================
-          E. SUCCESS STORIES WITH AUTHENTIC PORTRAITS
-      ======================================================== */}
-      <section className="py-20 lg:py-28 bg-white text-charcoal-900">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <ScrollReveal className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-            <span className="px-3.5 py-1.5 rounded-full bg-gold-100 text-gold-800 text-xs font-bold uppercase tracking-wider">
-              {t('stories.tag')}
-            </span>
-            <h2 className={`text-3xl sm:text-4xl lg:text-5xl font-bold text-forest-950 ${isTelugu ? 'font-telugu' : 'font-display'}`}>
-              {t('stories.title')}
-            </h2>
-            <p className="text-charcoal-700 text-base sm:text-lg">
-              {t('stories.subtitle')}
-            </p>
-            <p className="text-xs text-charcoal-500 italic">
-              {t('stories.consent_note')}
-            </p>
-          </ScrollReveal>
-
-          <ScrollReveal delay={0.1} className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {successStories.map((story) => (
-              <div
-                key={story.id}
-                className="card-press p-8 rounded-3xl bg-[#FAF8F5] border border-forest-100 shadow-md flex flex-col justify-between space-y-6 hover:-translate-y-1.5 hover:shadow-xl transition-all duration-300"
-              >
-                <div className="space-y-4">
-                  {/* Real Portrait Avatar */}
-                  <div className="flex items-center gap-4">
-                    <div className="relative w-16 h-16 rounded-full overflow-hidden border-2 border-gold-400 shadow-md shrink-0 bg-forest-900">
-                      <SafeImage
-                        src={story.image}
-                        fallback={story.fallback}
-                        alt={story.name}
-                        className="w-full h-full object-cover"
-                        loading="lazy"
-                      />
-                    </div>
-                    <div>
-                      <h3 className="text-lg font-bold text-forest-950 leading-tight">
-                        {story.name}
-                      </h3>
-                      <p className="text-xs font-semibold text-gold-600 mt-0.5">
-                        {story.role}
-                      </p>
-                    </div>
-                  </div>
-
-                  <p className={`text-sm text-charcoal-700 leading-relaxed italic ${isTelugu ? 'font-telugu' : 'font-body'}`}>
-                    {story.quote}
-                  </p>
-                </div>
-
-                <div className="pt-3 border-t border-forest-100 flex items-center justify-between text-xs text-forest-800 font-semibold">
-                  <span className="px-2.5 py-1 rounded-full bg-forest-100 text-forest-900 font-medium">
-                    {isTelugu ? story.tagTe : story.tagEn}
-                  </span>
-                  <span>{story.location}</span>
-                </div>
-              </div>
-            ))}
-          </ScrollReveal>
-
-          <div className="text-center mt-12">
-            <Link
-              to="/success-stories"
-              className="btn-press inline-flex items-center gap-2 text-forest-800 font-bold hover:text-gold-600 transition-colors group text-sm"
-            >
-              <span>{isTelugu ? 'అన్ని విజయ గాథలు చదవండి' : 'Read More Beneficiary Stories'}</span>
-              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-            </Link>
-          </div>
-        </div>
-      </section>
 
       {/* ========================================================
           F. AUTHENTIC PHOTO GALLERY WITH LIGHTBOX & FILTERS
@@ -1165,103 +1044,55 @@ export default function Home() {
       )}
 
       {/* ========================================================
-          G. DONATION & TRANSPARENCY CTA SECTION WITH INSTANT UPI
+          G. COMMUNITY EMPOWERMENT & GET IN TOUCH CTA SECTION
       ======================================================== */}
       <section className="py-20 lg:py-28 bg-gradient-to-br from-forest-950 via-forest-900 to-forest-950 text-white relative">
         <ScrollReveal className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-500/20 text-gold-300 text-xs sm:text-sm font-semibold tracking-wide border border-gold-400/30">
-            <Heart className="w-4 h-4 fill-gold-400 text-gold-400" />
-            <span>{isTelugu ? 'మీ సహకారం ఎంతో అమూల్యం' : 'Every Rupee Feeds Hope'}</span>
+            <Sparkles className="w-4 h-4 text-gold-400" />
+            <span>{isTelugu ? 'సమాజ సేవలో మీ భాగస్వామ్యం' : 'Grassroots Community Welfare'}</span>
           </div>
 
           <div className="space-y-3">
             <h2 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-gold-400 font-telugu leading-tight">
-              {`"${t('donate_cta.heading_telugu')}"`}
+              {isTelugu ? '"గ్రామీణ వికాసంలో మాతో భాగస్వామ్యం అవ్వండి"' : '"Together for Rural Dignity and Progress"'}
             </h2>
             <h3 className="text-2xl sm:text-4xl font-bold text-cream-100 font-display">
-              {t('donate_cta.heading_english')}
+              {isTelugu ? 'ఆంధ్రప్రదేశ్ ప్రజల అభ్యున్నతి కోసం నిరంతర క్షేత్ర సేవ' : 'Dedicated Grassroots Action in Andhra Pradesh'}
             </h3>
           </div>
 
           <p className="text-base sm:text-xl text-forest-200 max-w-2xl mx-auto leading-relaxed">
-            {t('donate_cta.desc')}
+            {isTelugu
+              ? 'కర్నూలు జిల్లా మరియు పరిసర గ్రామీణ ప్రాంతాలలో నిరుపేదల సంక్షేమం, పిల్లల విద్య, అన్నదానం మరియు మహిళా సాధికారత కార్యక్రమాలలో మాతో కలిసి పనిచేయడానికి సంప్రదించండి.'
+              : 'Join hands with Vennela Rural & Urban Development Society in Adoni and Kurnool district. Reach out to collaborate, volunteer, or seek support for community initiatives.'}
           </p>
-
-          {/* Quick Support Tiers */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto pt-2 text-xs font-semibold text-cream-100">
-            <div className="card-press p-4 rounded-2xl bg-white/10 border border-white/10 backdrop-blur-sm hover:border-gold-400/40 transition-colors">
-              <p className="text-gold-400 font-bold text-base mb-1">₹500</p>
-              <p>{t('donate_cta.tier1')}</p>
-            </div>
-            <div className="card-press p-4 rounded-2xl bg-white/10 border border-white/10 backdrop-blur-sm hover:border-gold-400/40 transition-colors">
-              <p className="text-gold-400 font-bold text-base mb-1">₹1,200</p>
-              <p>{t('donate_cta.tier2')}</p>
-            </div>
-            <div className="card-press p-4 rounded-2xl bg-white/10 border border-white/10 backdrop-blur-sm hover:border-gold-400/40 transition-colors">
-              <p className="text-gold-400 font-bold text-base mb-1">₹2,500</p>
-              <p>{t('donate_cta.tier3')}</p>
-            </div>
-            <div className="card-press p-4 rounded-2xl bg-white/10 border border-white/10 backdrop-blur-sm hover:border-gold-400/40 transition-colors">
-              <p className="text-gold-400 font-bold text-base mb-1">₹5,000</p>
-              <p>{t('donate_cta.tier4')}</p>
-            </div>
-          </div>
-
-          {/* Direct UPI ID Box with One-Click Copy */}
-          <div className="max-w-md mx-auto p-4 rounded-2xl bg-forest-950/90 border border-gold-400/40 flex items-center justify-between gap-3 shadow-2xl">
-            <div className="text-left">
-              <p className="text-[11px] uppercase tracking-wider text-gold-400 font-bold">
-                {isTelugu ? 'అధికారిక UPI ఐడీ' : 'Official Society UPI ID'}
-              </p>
-              <p className="text-sm sm:text-base font-mono font-semibold text-white">
-                venneladevsociety@upi
-              </p>
-            </div>
-            <button
-              onClick={handleCopyUpi}
-              type="button"
-              className="btn-press inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-gold-500 hover:bg-gold-400 text-forest-950 font-bold text-xs transition-colors shrink-0 cursor-pointer"
-            >
-              {copiedUpi ? (
-                <>
-                  <Check className="w-3.5 h-3.5 text-forest-950" />
-                  <span>{isTelugu ? 'కాపీ చేయబడింది' : 'Copied!'}</span>
-                </>
-              ) : (
-                <>
-                  <Copy className="w-3.5 h-3.5" />
-                  <span>{isTelugu ? 'కాపీ' : 'Copy UPI'}</span>
-                </>
-              )}
-            </button>
-          </div>
 
           {/* Call to Action Buttons */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 pt-4">
             <Link
-              to="/donate"
+              to="/contact"
               className="btn-press w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-10 py-4 rounded-full bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-forest-950 font-bold text-lg shadow-2xl shadow-gold-500/30 hover:scale-105 transition-all cursor-pointer"
             >
-              <Heart className="w-5 h-5 fill-forest-950 text-forest-950" />
-              <span>{t('donate_cta.btn_donate')}</span>
+              <Phone className="w-5 h-5 text-forest-950" />
+              <span>{isTelugu ? 'మాతో మాట్లాడండి / సంప్రదించండి' : 'Contact Our Team'}</span>
             </Link>
 
             <a
-              href="https://wa.me/919703644225?text=Hello%20Vennela%20Development%20Society,%20I%20would%20like%20to%20contribute%20towards%20your%20programs."
+              href="https://wa.me/919703644225?text=Hello%20Vennela%20Development%20Society,%20I%20would%20like%20to%20connect%20regarding%20community%20programs."
               target="_blank"
               rel="noopener noreferrer"
               className="btn-press w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-white/10 hover:bg-white/20 text-cream-100 font-semibold text-base border border-white/20 transition-all cursor-pointer"
             >
               <MessageCircle className="w-5 h-5 text-emerald-400" />
-              <span>{t('donate_cta.btn_whatsapp')}</span>
+              <span>{isTelugu ? 'వాట్సాప్ సందేశం పంపండి' : 'Chat on WhatsApp'}</span>
             </a>
 
             <Link
-              to="/contact"
+              to="/about"
               className="btn-press w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-white/5 hover:bg-white/15 text-cream-200 font-semibold text-base border border-white/15 transition-all cursor-pointer"
             >
-              <Phone className="w-4 h-4 text-gold-400" />
-              <span>{t('header.contact')}</span>
+              <span>{isTelugu ? 'మా లక్ష్యం & ఆశయం' : 'Our Mission & Vision'}</span>
             </Link>
           </div>
 

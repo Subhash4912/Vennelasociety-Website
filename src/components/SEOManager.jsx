@@ -10,10 +10,10 @@ const ROUTE_SEO = {
     descTe: 'వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని - ఆంధ్రప్రదేశ్‌లో బాలల విద్య, అన్నదానం, వృద్ధుల ఆశ్రయం, మహిళల కుట్టు శిక్షణ మరియు గ్రామీణ వికాసానికి అంకితమైన సేవా సంస్థ.'
   },
   '/about': {
-    titleEn: 'About Us & Founder Vennela | Vennela Rural & Urban Development Society, Adoni',
-    titleTe: 'మా గురించి & వ్యవస్థాపకురాలు వెన్నెల | వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని',
-    descEn: 'Learn about Founder Vennela, the mission, values, and grassroots dedication of Vennela Rural & Urban Development Society in transforming Adoni and Andhra Pradesh.',
-    descTe: 'వ్యవస్థాపకురాలు వెన్నెల ప్రస్థానం, సేవా దృక్పథం మరియు వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని లక్ష్యాలు.'
+    titleEn: 'About Us & Founder B. Elizabeth Rani, B.A. | Vennela Rural & Urban Development Society, Adoni',
+    titleTe: 'మా గురించి & వ్యవస్థాపకురాలు బి. ఎలిజబెత్ రాణి, B.A. | వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని',
+    descEn: 'Learn about Founder B. Elizabeth Rani, B.A., the mission, values, and grassroots dedication of Vennela Rural & Urban Development Society in transforming Adoni and Andhra Pradesh.',
+    descTe: 'వ్యవస్థాపకురాలు బి. ఎలిజబెత్ రాణి, B.A. గారి ప్రస్థానం, సేవా దృక్పథం మరియు వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని లక్ష్యాలు.'
   },
   '/programs': {
     titleEn: 'Our Programs & Initiatives | Vennela Rural & Urban Development Society, Adoni',
@@ -57,22 +57,10 @@ const ROUTE_SEO = {
     descEn: 'High-resolution field action photography showcasing ground activities, beneficiary smiles, and awards across Andhra Pradesh.',
     descTe: 'క్షేత్రస్థాయి సేవా కార్యక్రమాలు, ప్రభుత్వ అవార్డులు మరియు లబ్ధిదారుల నిజమైన ఫోటోల సంకలనం.'
   },
-  '/success-stories': {
-    titleEn: 'Beneficiary Success Stories | Vennela Rural & Urban Development Society, Adoni',
-    titleTe: 'విజయ గాథలు & స్ఫూర్తి కథనాలు | వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని',
-    descEn: 'Read real stories of hope and resilience from children, women tailors, and elders whose lives were transformed.',
-    descTe: 'మా సేవల ద్వారా ఆర్థిక స్వయం సమృద్ధి మరియు కొత్త జీవితాన్ని పొందిన వారి విజయ ప్రయాణాలు.'
-  },
-  '/donate': {
-    titleEn: 'Donate & Support | Vennela Rural & Urban Development Society, Adoni',
-    titleTe: 'విరాళం ఇవ్వండి & సహకరించండి | వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని',
-    descEn: 'Support grassroots welfare in Andhra Pradesh. 100% transparent donations via Instant UPI (venneladevsociety@upi) and Bank Transfer.',
-    descTe: 'మీ చిన్న సహాయం ఎంతో మంది జీవితాల్లో వెలుగులు నింపుతుంది. సులభంగా UPI ద్వారా విరాళం అందించండి.'
-  },
   '/contact': {
     titleEn: 'Contact Us | Vennela Rural & Urban Development Society, Adoni',
     titleTe: 'మమ్మల్ని సంప్రదించండి | వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని',
-    descEn: 'Get in touch with Vennela Rural & Urban Development Society, Adoni for donations, volunteering, or community visits in Andhra Pradesh.',
+    descEn: 'Get in touch with Vennela Rural & Urban Development Society, Adoni for volunteering, collaboration, or community visits in Andhra Pradesh.',
     descTe: 'వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని కార్యాలయం చిరునామా, ఫోన్ నంబర్ మరియు సంప్రదింపు వివరాలు.'
   }
 };

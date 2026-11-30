@@ -51,19 +51,29 @@ export default function Footer() {
               </div>
             </div>
 
-            {/* Contact Details Only */}
+            {/* Contact Details & Founder */}
             <div className="md:col-span-6 space-y-3">
-              <h4 className="text-xs sm:text-sm font-bold text-gold-400 uppercase tracking-wider pb-1 border-b border-white/10 w-fit">
-                {t('footer.contact_info')}
-              </h4>
+              <div className="flex flex-wrap items-center justify-between gap-2 pb-1 border-b border-white/10">
+                <h4 className="text-xs sm:text-sm font-bold text-gold-400 uppercase tracking-wider">
+                  {t('footer.contact_info')}
+                </h4>
+                <span className="text-[11px] font-semibold text-gold-300 bg-forest-900/80 px-2.5 py-0.5 rounded-full border border-gold-400/30">
+                  {isTelugu ? 'వ్యవస్థాపకురాలు: బి. ఎలిజబెత్ రాణి, B.A.' : 'Founder: B. Elizabeth Rani, B.A.'}
+                </span>
+              </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-forest-200">
-                <a
-                  href="tel:+919703644225"
-                  className="flex items-center gap-2.5 hover:text-gold-300 transition-colors group"
-                >
-                  <Phone className="w-4 h-4 text-gold-400 shrink-0 group-hover:scale-110 transition-transform" />
-                  <span className="font-semibold">+91 97036 44225</span>
-                </a>
+                <div className="flex items-center gap-2.5">
+                  <Phone className="w-4 h-4 text-gold-400 shrink-0" />
+                  <div className="flex flex-wrap items-center gap-1.5 font-semibold">
+                    <a href="tel:+919703644225" className="hover:text-gold-300 transition-colors">
+                      97036 44225
+                    </a>
+                    <span className="text-gray-400">/</span>
+                    <a href="tel:+916305290228" className="hover:text-gold-300 transition-colors">
+                      63052 90228
+                    </a>
+                  </div>
+                </div>
 
                 <a
                   href="https://wa.me/919703644225"
@@ -83,7 +93,7 @@ export default function Footer() {
                   <span className="truncate">1979.rani@gmail.com</span>
                 </a>
 
-                <div className="flex items-start gap-2.5">
+                <div className="flex items-start gap-2.5 sm:col-span-2">
                   <MapPin className="w-4 h-4 text-gold-400 shrink-0 mt-0.5" />
                   <span className="leading-snug">{t('contact_page.address_value')}</span>
                 </div>
