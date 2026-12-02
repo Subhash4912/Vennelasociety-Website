@@ -71,37 +71,59 @@ export default function SEOManager() {
   const isTelugu = (i18n.language || 'en').startsWith('te');
 
   useEffect(() => {
-    const pageSeo = ROUTE_SEO[pathname] || ROUTE_SEO['/'];
-    const title = isTelugu ? pageSeo.titleTe : pageSeo.titleEn;
+    const normalizedPath = pathname.length > 1 && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
+    const isKnownRoute = Boolean(ROUTE_SEO[normalizedPath]);
+    const pageSeo = ROUTE_SEO[normalizedPath] || ROUTE_SEO['/'];
+    const title = isKnownRoute
+      ? isTelugu
+        ? pageSeo.titleTe
+        : pageSeo.titleEn
+      : 'Page Not Found | Vennela Rural & Urban Development Society, Adoni';
     const desc = isTelugu ? pageSeo.descTe : pageSeo.descEn;
-    const canonicalUrl = `https://vennelasociety.com${pathname === '/' ? '' : pathname}`;
+    const canonicalUrl = `https://vennelasociety.com${normalizedPath === '/' ? '' : normalizedPath}`;
 
-    // Update Document Title
+    const setMeta = (selector, attrName, attrValue, content) => {
+      let el = document.querySelector(selector);
+      if (!el) {
+        el = document.createElement('meta');
+        el.setAttribute(attrName, attrValue);
+        document.head.appendChild(el);
+      }
+      el.setAttribute('content', content);
+    };
+
+    // Update Document Title & Meta Title
     document.title = title;
+    setMeta('meta[name="title"]', 'name', 'title', title);
+
+    // Update Robots Directive (prevent indexing soft-404 routes)
+    setMeta(
+      'meta[name="robots"]',
+      'name',
+      'robots',
+      isKnownRoute
+        ? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+        : 'noindex, follow'
+    );
 
     // Update Meta Description
-    let metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) {
-      metaDesc.setAttribute('content', desc);
-    }
+    setMeta('meta[name="description"]', 'name', 'description', desc);
 
     // Update Canonical URL
     let canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) {
-      canonical.setAttribute('href', canonicalUrl);
+      canonical.setAttribute('href', isKnownRoute ? canonicalUrl : 'https://vennelasociety.com/');
     }
 
-    // Update Open Graph URL
-    let ogUrl = document.querySelector('meta[property="og:url"]');
-    if (ogUrl) {
-      ogUrl.setAttribute('content', canonicalUrl);
-    }
+    // Update Open Graph Tags
+    setMeta('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);
+    setMeta('meta[property="og:title"]', 'property', 'og:title', title);
+    setMeta('meta[property="og:description"]', 'property', 'og:description', desc);
 
-    // Update Open Graph Title
-    let ogTitle = document.querySelector('meta[property="og:title"]');
-    if (ogTitle) {
-      ogTitle.setAttribute('content', title);
-    }
+    // Update Twitter Card Tags
+    setMeta('meta[name="twitter:url"]', 'name', 'twitter:url', canonicalUrl);
+    setMeta('meta[name="twitter:title"]', 'name', 'twitter:title', title);
+    setMeta('meta[name="twitter:description"]', 'name', 'twitter:description', desc);
   }, [pathname, isTelugu]);
 
   return null;

@@ -3,10 +3,13 @@
 # Domain: vennelasociety.com
 # ==============================================================================
 
-# 1. Force HTTPS Redirection
+# 1. Force HTTPS & Canonical Non-WWW Redirection
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^(.*)$ https://%1/$1 [L,R=301]
   RewriteCond %{HTTPS} off
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
   RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 </IfModule>
 
