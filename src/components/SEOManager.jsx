@@ -80,7 +80,7 @@ export default function SEOManager() {
         : pageSeo.titleEn
       : 'Page Not Found | Vennela Rural & Urban Development Society, Adoni';
     const desc = isTelugu ? pageSeo.descTe : pageSeo.descEn;
-    const canonicalUrl = `https://vennelasociety.com${normalizedPath === '/' ? '' : normalizedPath}`;
+    const canonicalUrl = `https://vennelasociety.in${normalizedPath === '/' ? '' : normalizedPath}`;
 
     const setMeta = (selector, attrName, attrValue, content) => {
       let el = document.querySelector(selector);
@@ -112,7 +112,7 @@ export default function SEOManager() {
     // Update Canonical URL
     let canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) {
-      canonical.setAttribute('href', isKnownRoute ? canonicalUrl : 'https://vennelasociety.com/');
+      canonical.setAttribute('href', isKnownRoute ? canonicalUrl : 'https://vennelasociety.in/');
     }
 
     // Update Open Graph Tags
