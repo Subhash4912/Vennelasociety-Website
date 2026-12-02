@@ -185,7 +185,7 @@ export default function Programs() {
           <p className="text-base text-forest-200 max-w-2xl mx-auto leading-relaxed">
             {isTelugu
               ? 'ఆంధ్రప్రదేశ్‌లోని గ్రామాల్లో నిరుపేదల అభ్యున్నతి మరియు సేవా కార్యక్రమాలలో భాగస్వాములు కావడానికి మమ్మల్ని సంప్రదించండి.'
-              : 'Reach out to collaborate, volunteer, or support our community initiatives across Andhra Pradesh.'}
+              : 'Reach out to collaborate or learn more about our community initiatives across Andhra Pradesh.'}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <Link

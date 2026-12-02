@@ -44,8 +44,8 @@ export default function Gallery() {
       category: 'awards',
       titleEn: 'Maksh Global Foundation South India Awards Presentation',
       titleTe: 'మాక్ష్ గ్లోబల్ ఫౌండేషన్ సౌత్ ఇండియా అవార్డ్స్ ప్రతిష్టాత్మక గౌరవం',
-      descEn: 'Founder B. Elizabeth Rani, B.A. receiving the prestigious Kamadhenu golden memento and official citation honoring grassroots humanitarian service.',
-      descTe: 'నిరుపేదల అభ్యున్నతికి చేసిన విశేష సేవలకు గాను వ్యవస్థాపకురాలు బి. ఎలిజబెత్ రాణి, B.A. గారికి కామధేను బంగారు జ్ఞాపికతో సత్కరించిన మాక్ష్ గ్లోబల్ ఫౌండేషన్.'
+      descEn: 'Founder B. Elizabeth Rani receiving the prestigious Kamadhenu golden memento and official citation honoring grassroots humanitarian service.',
+      descTe: 'నిరుపేదల అభ్యున్నతికి చేసిన విశేష సేవలకు గాను వ్యవస్థాపకురాలు బి. ఎలిజబెత్ రాణి గారికి కామధేను బంగారు జ్ఞాపికతో సత్కరించిన మాక్ష్ గ్లోబల్ ఫౌండేషన్.'
     },
     {
       id: 2,
@@ -72,10 +72,10 @@ export default function Gallery() {
       src: '/assets/images/logo/vennela-founder.jpeg',
       fallback: '/assets/images/real/vennela-founder.jpeg',
       category: 'awards',
-      titleEn: 'Founder B. Elizabeth Rani, B.A. — Keynote Address & Leadership Honor',
-      titleTe: 'బి. ఎలిజబెత్ రాణి, B.A. గారి ప్రసంగం — ఉత్తమ నాయకత్వ సత్కారం',
-      descEn: 'Founder B. Elizabeth Rani, B.A. addressing the audience after receiving the State Leadership Award for dedicated grassroots social service.',
-      descTe: 'గ్రామీణ ప్రాంతాల్లో విశేష సేవలు అందించినందుకు ఉత్తమ నాయకత్వ పురస్కారం అందుకుంటూ ప్రసంగిస్తున్న బి. ఎలిజబెత్ రాణి, B.A. గారు.'
+      titleEn: 'Founder B. Elizabeth Rani — Keynote Address & Leadership Honor',
+      titleTe: 'బి. ఎలిజబెత్ రాణి గారి ప్రసంగం — ఉత్తమ నాయకత్వ సత్కారం',
+      descEn: 'Founder B. Elizabeth Rani addressing the audience after receiving the State Leadership Award for dedicated grassroots social service.',
+      descTe: 'గ్రామీణ ప్రాంతాల్లో విశేష సేవలు అందించినందుకు ఉత్తమ నాయకత్వ పురస్కారం అందుకుంటూ ప్రసంగిస్తున్న బి. ఎలిజబెత్ రాణి గారు.'
     },
     {
       id: 5,
@@ -96,7 +96,7 @@ export default function Gallery() {
       category: 'legal',
       titleEn: 'National Legal Services Day Rally — Kurnool District Court',
       titleTe: 'జాతీయ న్యాయ సేవా దినోత్సవం — జిల్లా కోర్టు, కర్నూలు',
-      descEn: 'Official legal awareness procession organized with District Legal Services Authority (DLSA) Kurnool, led by Principal District Judge and Founder B. Elizabeth Rani, B.A.',
+      descEn: 'Official legal awareness procession organized with District Legal Services Authority (DLSA) Kurnool, led by Principal District Judge and Founder B. Elizabeth Rani',
       descTe: 'కర్నూలు జిల్లా న్యాయ సేవా అధికార సంస్థ ఆధ్వర్యంలో జిల్లా కోర్టు భవనాల వద్ద నిర్వహించిన అధికారిక న్యాయ అవగాహన ర్యాలీ.'
     },
     {
@@ -136,8 +136,8 @@ export default function Gallery() {
       category: 'legal',
       titleEn: 'Official Procession Banner — National Legal Services Day',
       titleTe: 'జిల్లా న్యాయ సేవా అధికార సంస్థ అధికారిక బ్యానర్ ప్రదర్శన',
-      descEn: 'Judicial officers, advocates, and Vennela Society volunteers marching together carrying the National Legal Services Day banner.',
-      descTe: 'న్యాయాధికారులు, న్యాయవాదులు మరియు వెన్నెలా వాలంటీర్లు కలిసి చట్టపరమైన హక్కులపై నిర్వహించిన చైతన్య యాత్ర.'
+      descEn: 'Judicial officers, advocates, and Vennela Society members marching together carrying the National Legal Services Day banner.',
+      descTe: 'న్యాయాధికారులు, న్యాయవాదులు మరియు వెన్నెల సొసైటీ సభ్యులు కలిసి చట్టపరమైన హక్కులపై నిర్వహించిన చైతన్య యాత్ర.'
     },
     {
       id: 11,
@@ -178,7 +178,7 @@ export default function Gallery() {
       category: 'education',
       titleEn: 'Village Stone Bench Open Study Circle in Gudipadu',
       titleTe: 'గుడిపాడు గ్రామంలో రాతి బల్లపై పిల్లల అభ్యాసం',
-      descEn: 'Rural students practicing handwriting and reading during community volunteer tutoring in Gudipadu village.',
+      descEn: 'Rural students practicing handwriting and reading during community tutoring in Gudipadu village.',
       descTe: 'గ్రామ ప్రాంగణంలో రాతి బల్లపై కూర్చొని అక్షరాభ్యాసం మరియు చదువు నేర్చుకుంటున్న గ్రామీణ బాలలు.'
     },
     {
@@ -186,9 +186,9 @@ export default function Gallery() {
       src: '/assets/images/real/child-education-student-mentoring.jpg',
       fallback: '/assets/images/real/gudipadu-village-stone-bench-study.jpg',
       category: 'education',
-      titleEn: 'Student Mentoring & Volunteer Academic Guidance',
+      titleEn: 'Student Mentoring & Academic Guidance',
       titleTe: 'విద్యార్థులకు వ్యక్తిగత మార్గదర్శకత్వం & బోధన',
-      descEn: 'Founder B. Elizabeth Rani, B.A. and community volunteers providing dedicated subject mentoring and study kits to village school children.',
+      descEn: 'Founder B. Elizabeth Rani and community mentors providing dedicated subject mentoring and study kits to village school children.',
       descTe: 'గ్రామీణ పాఠశాల విద్యార్థులకు వ్యక్తిగతంగా పాఠాలు బోధిస్తూ, విద్యా సామగ్రిని అందజేస్తున్న దృశ్యం.'
     },
     {
@@ -302,8 +302,8 @@ export default function Gallery() {
       category: 'elderly',
       titleEn: 'Loving Senior Citizen Pension Assistance on Charpoy',
       titleTe: 'వృద్ధురాలి యోగక్షేమాలు & పింఛన్ నమోదు',
-      descEn: 'Founder B. Elizabeth Rani, B.A. sitting alongside an elderly village grandmother on a charpoy reviewing pension documentation.',
-      descTe: 'మంచంపై కూర్చున్న వృద్ధురాలిని ఆప్యాయంగా పలకరించి ప్రభుత్వ పింఛన్ దరఖాస్తును నమోదు చేస్తున్న బి. ఎలిజబెత్ రాణి, B.A. గారు.'
+      descEn: 'Founder B. Elizabeth Rani sitting alongside an elderly village grandmother on a charpoy reviewing pension documentation.',
+      descTe: 'మంచంపై కూర్చున్న వృద్ధురాలిని ఆప్యాయంగా పలకరించి ప్రభుత్వ పింఛన్ దరఖాస్తును నమోదు చేస్తున్న బి. ఎలిజబెత్ రాణి గారు.'
     },
     {
       id: 22,
@@ -312,7 +312,7 @@ export default function Gallery() {
       category: 'elderly',
       titleEn: 'Doorstep Senior Welfare Listening Session',
       titleTe: 'ఇంటి గుమ్మం వద్ద వృద్ధుల సమస్యల వినతి',
-      descEn: 'Founder B. Elizabeth Rani, B.A. sitting on porch steps with village grandmother checking medical and social welfare needs.',
+      descEn: 'Founder B. Elizabeth Rani sitting on porch steps with village grandmother checking medical and social welfare needs.',
       descTe: 'గ్రామంలోని ఇంటి మెట్లపై కూర్చుని వృద్ధురాలి ఆరోగ్య మరియు పింఛన్ సమస్యలను నమోదు చేస్తున్న దృశ్యం.'
     },
     {
@@ -390,8 +390,8 @@ export default function Gallery() {
       src: '/assets/images/real/vennela-elderly-welfare-survey.jpg',
       fallback: '/assets/images/real/program-elderly-care.jpg',
       category: 'elderly',
-      titleEn: 'Elder Welfare Documentation by Founder B. Elizabeth Rani, B.A.',
-      titleTe: 'బి. ఎలిజబెత్ రాణి, B.A. గారిచే వృద్ధుల సంక్షేమ దరఖాస్తు నమోదు',
+      titleEn: 'Elder Welfare Documentation by Founder B. Elizabeth Rani',
+      titleTe: 'బి. ఎలిజబెత్ రాణి గారిచే వృద్ధుల సంక్షేమ దరఖాస్తు నమోదు',
       descEn: 'Documenting the medical history and destitute status of rural elders for direct society sanctuary admission.',
       descTe: 'ఆశ్రయం అవసరమైన నిరుపేద వృద్ధులను సంస్థ వృద్ధాశ్రమంలో చేర్చుకునేందుకు వివరాలు సేకరిస్తున్న దృశ్యం.'
     },
@@ -424,7 +424,7 @@ export default function Gallery() {
       category: 'women',
       titleEn: 'Rural Woman Tailoring & Enterprise Doorstep Check',
       titleTe: 'నీలి రంగు ఇంటి వద్ద మహిళా సర్వే',
-      descEn: 'Founder B. Elizabeth Rani, B.A. conducting livelihood survey with rural woman in front of blue village dwelling.',
+      descEn: 'Founder B. Elizabeth Rani conducting livelihood survey with rural woman in front of blue village dwelling.',
       descTe: 'నీలి రంగు గోడల ఇంటి వద్ద నిలబడిన మహిళకు స్వయం ఉపాధి మరియు టైలరింగ్ తోడ్పాటును వివరిస్తున్న దృశ్యం.'
     },
     {
@@ -486,8 +486,8 @@ export default function Gallery() {
       category: 'rural',
       titleEn: 'Village Youth Welfare Signature & Consent Drive',
       titleTe: 'గ్రామ యువకుల సంక్షేమ దరఖాస్తు సంతకాల ప్రక్రియ',
-      descEn: 'Community volunteers guiding village youth through official documentation and scheme registration.',
-      descTe: 'గుడిపాడు గ్రామంలో యువకులకు ప్రభుత్వ సంక్షేమ దరఖాస్తులపై మార్గదర్శకత్వం అందిస్తున్న వాలంటీర్లు.'
+      descEn: 'Society field team guiding village youth through official documentation and scheme registration.',
+      descTe: 'గుడిపాడు గ్రామంలో యువకులకు ప్రభుత్వ సంక్షేమ దరఖాస్తులపై మార్గదర్శకత్వం అందిస్తున్న సేవా బృందం.'
     },
     {
       id: 40,
@@ -506,8 +506,8 @@ export default function Gallery() {
       category: 'rural',
       titleEn: 'GPS Geotagged Fieldwork Verification in Gudipadu',
       titleTe: 'గుడిపాడు గ్రామంలో జీపీఎస్ జియో-ట్యాగ్డ్ క్షేత్ర సర్వే',
-      descEn: 'Founder B. Elizabeth Rani, B.A. conducting transparent, GPS-logged household surveys across village wards.',
-      descTe: 'పారదర్శకమైన సాంఘిక సేవల కోసం గుడిపాడు గ్రామంలో స్వయంగా ఇంటింటి సర్వే నిర్వహిస్తున్న బి. ఎలిజబెత్ రాణి, B.A. గారు.'
+      descEn: 'Founder B. Elizabeth Rani conducting transparent, GPS-logged household surveys across village wards.',
+      descTe: 'పారదర్శకమైన సాంఘిక సేవల కోసం గుడిపాడు గ్రామంలో స్వయంగా ఇంటింటి సర్వే నిర్వహిస్తున్న బి. ఎలిజబెత్ రాణి గారు.'
     },
     {
       id: 42,
@@ -534,20 +534,20 @@ export default function Gallery() {
       src: '/assets/images/real/founder-smt-vennela-doorstep.jpg',
       fallback: '/assets/images/real/founder-smt-vennela.jpg',
       category: 'rural',
-      titleEn: 'Founder B. Elizabeth Rani, B.A. Listening to Village Mother at Doorstep',
-      titleTe: 'ఇంటి గుమ్మం వద్ద గ్రామీణ తల్లి వినతులను ఆలకిస్తున్న బి. ఎలిజబెత్ రాణి, B.A. గారు',
+      titleEn: 'Founder B. Elizabeth Rani Listening to Village Mother at Doorstep',
+      titleTe: 'ఇంటి గుమ్మం వద్ద గ్రామీణ తల్లి వినతులను ఆలకిస్తున్న బి. ఎలిజబెత్ రాణి గారు',
       descEn: 'Direct engagement with rural women to understand their challenges with ration supplies, child schooling, and health.',
-      descTe: 'గ్రామీణ మహిళల కష్టాలను స్వయంగా వింటూ వారికి తగిన పరిష్కారాలను వివరిస్తున్న బి. ఎలిజబెత్ రాణి, B.A. గారు.'
+      descTe: 'గ్రామీణ మహిళల కష్టాలను స్వయంగా వింటూ వారికి తగిన పరిష్కారాలను వివరిస్తున్న బి. ఎలిజబెత్ రాణి గారు.'
     },
     {
       id: 45,
       src: '/assets/images/real/founder-smt-vennela.jpg',
       fallback: '/assets/images/real/founder-smt-vennela-doorstep.jpg',
       category: 'rural',
-      titleEn: 'Founder B. Elizabeth Rani, B.A. on Village Ground Survey',
-      titleTe: 'గ్రామాల్లో క్షేత్రస్థాయి పరిశీలనలో బి. ఎలిజబెత్ రాణి, B.A. గారు',
+      titleEn: 'Founder B. Elizabeth Rani on Village Ground Survey',
+      titleTe: 'గ్రామాల్లో క్షేత్రస్థాయి పరిశీలనలో బి. ఎలిజబెత్ రాణి గారు',
       descEn: 'Walking through rural hamlets to ensure no destitute citizen is left behind in development initiatives.',
-      descTe: 'గ్రామాల్లోని మారుమూల వాడల్లో పర్యటిస్తూ నిరుపేదలకు తోడ్పాటు అందిస్తున్న బి. ఎలిజబెత్ రాణి, B.A. గారు.'
+      descTe: 'గ్రామాల్లోని మారుమూల వాడల్లో పర్యటిస్తూ నిరుపేదలకు తోడ్పాటు అందిస్తున్న బి. ఎలిజబెత్ రాణి గారు.'
     },
     {
       id: 46,
@@ -814,15 +814,15 @@ export default function Gallery() {
           </div>
         )}
 
-        {/* Volunteer & Community Connect CTA */}
+        {/* Community Connect CTA */}
         <div className="mt-20 bg-forest-900 rounded-3xl p-8 sm:p-12 text-white text-center space-y-6">
           <h3 className={`text-2xl sm:text-4xl font-bold text-cream-100 ${isTelugu ? 'font-telugu' : 'font-display'}`}>
             {isTelugu ? 'ఈ వాస్తవ సేవా ప్రయాణంలో మీరూ భాగస్వామ్యం అవ్వండి' : 'Join Our Verified Grassroots Mission'}
           </h3>
           <p className="text-sm sm:text-base text-forest-200 max-w-2xl mx-auto">
             {isTelugu
-              ? 'క్షేత్రస్థాయి సేవా కార్యక్రమాల్లో పాల్గొనడానికి మరియు సమాజ మార్పులో భాగస్వాములు కావడానికి మమ్మల్ని సంప్రదించండి.'
-              : 'Connect with us to participate in grassroots community initiatives, volunteering, and local empowerment programs.'}
+              ? 'క్షేత్రస్థాయి సేవా కార్యక్రమాలు మరియు స్థానిక అభివృద్ధి కార్యక్రమాల గురించి తెలుసుకోవడానికి మమ్మల్ని సంప్రదించండి.'
+              : 'Connect with us to learn more about our grassroots community initiatives and local empowerment programs.'}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <Link

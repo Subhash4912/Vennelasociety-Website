@@ -439,7 +439,7 @@ export default function Header() {
               {/* Subtle Divider */}
               <span className="text-gray-300/80 font-light select-none px-0.5 hidden 2xl:inline">|</span>
 
-              {/* Contact & Volunteer */}
+              {/* Contact Us */}
               <NavLink
                 to="/contact"
                 className={({ isActive }) =>
@@ -670,7 +670,7 @@ export default function Header() {
                   <span>{t('header.gallery')}</span>
                 </NavLink>
 
-                {/* 5. Contact & Volunteer */}
+                {/* 5. Contact Us */}
                 <NavLink
                   to="/contact"
                   onClick={closeMenus}

@@ -115,7 +115,7 @@ export default function ChildEducation() {
             <div className="rounded-2xl overflow-hidden bg-white shadow-md border border-forest-100 aspect-[4/3] group relative">
               <img
                 src="/assets/images/real/child-education-student-mentoring.jpg"
-                alt="Founder B. Elizabeth Rani, B.A. and volunteers mentoring school students"
+                alt="Founder B. Elizabeth Rani and mentors guiding school students"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-forest-950/80 via-transparent to-transparent flex items-end p-4">
@@ -190,7 +190,7 @@ export default function ChildEducation() {
           </p>
         </div>
 
-        {/* Volunteer / Community Action Card */}
+        {/* Community Action Card */}
         <div className="bg-gradient-to-r from-forest-900 to-forest-800 rounded-3xl p-8 sm:p-12 text-white text-center space-y-6 shadow-xl">
           <GraduationCap className="w-12 h-12 text-gold-400 mx-auto" />
           <h3 className={`text-2xl sm:text-4xl font-bold text-cream-100 ${isTelugu ? 'font-telugu' : 'font-display'}`}>
@@ -198,15 +198,15 @@ export default function ChildEducation() {
           </h3>
           <p className="text-sm sm:text-base text-forest-200 max-w-2xl mx-auto leading-relaxed">
             {isTelugu
-              ? 'గ్రామీణ ప్రాంత విద్యార్థులకు ఉచిత ట్యూషన్లు, మార్గదర్శకత్వం అందించడానికి మరియు మా సేవా ప్రయాణంలో భాగస్వాములు కావడానికి మమ్మల్ని సంప్రదించండి.'
-              : 'Join our educational outreach by volunteering as an evening tutor, mentoring village students, or collaborating with our education centers.'}
+              ? 'గ్రామీణ ప్రాంత విద్యార్థులకు ఉచిత ట్యూషన్లు, మార్గదర్శకత్వం మరియు మా విద్యా కార్యక్రమాల గురించి తెలుసుకోవడానికి మమ్మల్ని సంప్రదించండి.'
+              : 'Connect with our educational outreach centers for student mentorship, study kit initiatives, or local school collaborations.'}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link
               to="/contact"
               className="px-8 py-3.5 rounded-full bg-gold-500 hover:bg-gold-400 text-forest-950 font-bold text-sm shadow-lg transition-transform hover:scale-105 inline-flex items-center gap-2"
             >
-              <span>{isTelugu ? 'టీచర్‌గా వాలంటీర్ అవ్వండి / సంప్రదించండి' : 'Volunteer / Contact Us'}</span>
+              <span>{isTelugu ? 'మమ్మల్ని సంప్రదించండి' : 'Contact Us'}</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>

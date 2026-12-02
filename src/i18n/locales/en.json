@@ -27,7 +27,7 @@
     "gov_initiatives": "Govt Initiatives",
     "gallery": "Gallery",
     "stories": "Success Stories",
-    "contact": "Contact & Volunteer",
+    "contact": "Contact Us",
     "donate": "Donate Now",
     "language": "Language",
     "tagline": "Bringing Hope. Empowering Lives. Building a Better Tomorrow."
@@ -39,7 +39,7 @@
     "description": "Supporting children with quality education, empowering rural women through tailoring & skills, providing compassionate shelter for elders, and nurturing resilient rural communities across Andhra Pradesh.",
     "cta_donate": "Donate Now",
     "cta_explore": "Explore Our Work",
-    "cta_volunteer": "Join as a Volunteer",
+    "cta_volunteer": "Contact Us",
     "badge_elderly": "Compassionate Elder Shelter",
     "badge_women": "Vocational Tailoring Academy",
     "badge_children": "Child Learning Support",
@@ -47,12 +47,12 @@
   },
   "founder": {
     "tag": "Leadership & Vision",
-    "title": "Meet B. Elizabeth Rani, B.A., Our Founder",
+    "title": "Meet B. Elizabeth Rani, Our Founder",
     "role": "Founder & Grassroots Social Worker",
-    "bio_p1": "B. Elizabeth Rani, B.A. founded Vennela Rural & Urban Development Society, Adoni with an unwavering conviction: that no elderly person in our villages should face abandonment, no child should drop out for lack of books, and every rural woman should have the vocational tools to stand on her own feet.",
+    "bio_p1": "B. Elizabeth Rani founded Vennela Rural & Urban Development Society, Adoni with an unwavering conviction: that no elderly person in our villages should face abandonment, no child should drop out for lack of books, and every rural woman should have the vocational tools to stand on her own feet.",
     "bio_p2": "Rooted in Indiranagar, Adoni and rural Andhra Pradesh, B. Elizabeth Rani began this mission through hands-on service—cooking and serving meals to impoverished elders, gathering school children for evening study circles, and organizing women into stitching cooperatives. Today, this personal dedication has evolved into a trusted society touching hundreds of lives.",
     "quote": "“True social change does not happen through distant speeches. It happens in the dusty lanes of our villages—holding an elder's hand with dignity, handing a child their first clean notebook, and placing a sewing machine into a woman's hands so she can feed her family with pride.”",
-    "quote_author": "— B. Elizabeth Rani, B.A., Founder",
+    "quote_author": "— B. Elizabeth Rani, Founder",
     "highlights": {
       "community": "100% Village-Centered",
       "transparency": "Transparent Ground Service",
@@ -242,8 +242,8 @@
     "in_kind_desc": "We gratefully accept clean clothes, functional sewing machines, unused school bags, notebooks, and dry grain bags for our Old Age Home."
   },
   "contact_page": {
-    "title": "Contact & Volunteer With Us",
-    "subtitle": "Whether you want to volunteer your time, visit our Old Age Home, or support our programs, we are eager to welcome you.",
+    "title": "Contact Us",
+    "subtitle": "Whether you wish to visit our Old Age Home, collaborate on community welfare, or inquire about our programs, we welcome you.",
     "contact_info_title": "Get In Touch",
     "address_label": "Registered Office & Operational Base",
     "address_value": "D.No. 21/404/80, Indiranagar, Adoni-518 301, Kurnool District, Andhra Pradesh, India",

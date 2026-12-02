@@ -49,7 +49,7 @@ export default function FoodSupport() {
             <div className="rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/3] relative">
               <img
                 src="/assets/images/real/program-food-ration-support.jpg"
-                alt="Volunteers distributing essential food and ration packages to poor families"
+                alt="Team members distributing essential food and ration packages to poor families"
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
@@ -176,8 +176,8 @@ export default function FoodSupport() {
           </h3>
           <p className="text-sm text-forest-200 max-w-2xl mx-auto leading-relaxed">
             {isTelugu
-              ? 'మా అన్నదాన కార్యక్రమాలలో వాలంటీర్‌గా పాల్గొనడానికి లేదా గ్రామాల్లో ఆహార సహాయం అవసరమైన వారిని తెలియజేయడానికి మమ్మల్ని సంప్రదించండి.'
-              : 'Reach out to volunteer with our daily food distribution drives or connect us with communities needing nutritional support.'}
+              ? 'గ్రామాల్లో ఆహార సహాయం మరియు అన్నదాన కార్యక్రమాల సమన్వయం కొరకు మమ్మల్ని సంప్రదించండి.'
+              : 'Reach out to coordinate with our daily food distribution drives or connect us with communities needing nutritional support.'}
           </p>
           <div className="pt-2">
             <Link

@@ -82,7 +82,7 @@ export default function RuralDevelopment() {
                 isTelugu ? 'గ్రామీణ పాఠశాలలు & అంగన్‌వాడీల్లో స్వచ్ఛ తాగునీటి శుద్ధీకరణ ప్లాంట్ల ఏర్పాటు' : 'Safe drinking water installations & community filtration systems in rural schools and hamlets',
                 isTelugu ? 'గ్రామ పారిశుధ్యం, మురుగు కాలువల శుభ్రత మరియు కాలుష్య రహిత పరిసరాల అవగాహన' : 'Village hygiene campaigns, drainage clearing drives, and plastic-free village pledges',
                 isTelugu ? 'ఇంటింటి సంక్షేమ సర్వే: నిరుపేద కుటుంబాల సమస్యలను గుర్తించి ప్రభుత్వ శాఖలకు నివేదించడం' : 'Comprehensive GPS household audits documenting unserved infrastructure and welfare entitlement gaps',
-                isTelugu ? 'గ్రామీణ యువతకు సామాజిక సేవా స్ఫూర్తి మరియు ఉపాధి నైపుణ్యాల మార్గదర్శకత్వం' : 'Organizing youth volunteer corps for emergency disaster response and local community guardianship'
+                isTelugu ? 'గ్రామీణ యువతకు సామాజిక సేవా స్ఫూర్తి మరియు ఉపాధి నైపుణ్యాల మార్గదర్శకత్వం' : 'Organizing village youth leadership groups for emergency disaster response and local community guardianship'
               ].map((text, idx) => (
                 <div key={idx} className="flex items-start gap-3 p-3.5 rounded-xl bg-white shadow-sm border border-forest-100">
                   <CheckCircle2 className="w-5 h-5 text-forest-700 shrink-0 mt-0.5" />
@@ -181,12 +181,12 @@ export default function RuralDevelopment() {
             <p className="text-sm text-charcoal-600 leading-relaxed">
               {isTelugu
                 ? 'గ్రామీణ యువతకు సామాజిక సేవా స్ఫూర్తి మరియు ఉపాధి అవకాశాలపై నిపుణుల సలహాలు అందించడం.'
-                : 'Organizing village youth volunteer circles for emergency relief and career counseling workshops.'}
+                : 'Organizing village youth circles for emergency relief and career counseling workshops.'}
             </p>
           </div>
         </div>
 
-        {/* Community Outreach & Volunteer Action */}
+        {/* Community Outreach Action */}
         <div className="bg-gradient-to-r from-forest-900 to-forest-800 rounded-3xl p-8 sm:p-12 text-white text-center space-y-6 shadow-xl">
           <Trees className="w-12 h-12 text-gold-400 mx-auto" />
           <h3 className={`text-2xl sm:text-4xl font-bold text-cream-100 ${isTelugu ? 'font-telugu' : 'font-display'}`}>

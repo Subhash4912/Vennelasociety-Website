@@ -83,7 +83,7 @@ export default function About() {
                     {t('founder.role')}
                   </span>
                   <h3 className="text-2xl sm:text-3xl font-bold font-display text-white">
-                    {isTelugu ? 'శ్రీమతి బి. ఎలిజబెత్ రాణి, B.A.' : 'B. Elizabeth Rani, B.A.'}
+                    {isTelugu ? 'శ్రీమతి బి. ఎలిజబెత్ రాణి' : 'B. Elizabeth Rani'}
                   </h3>
                   <p className="text-xs sm:text-sm text-gold-200 mt-1 font-medium">
                     {isTelugu ? 'వ్యవస్థాపకురాలు & సామాజిక నాయకురాలు • ఆంధ్రప్రదేశ్' : 'Founder & Grassroots Social Worker • Andhra Pradesh'}
@@ -152,7 +152,7 @@ export default function About() {
                     {isTelugu ? 'వ్యవస్థాపకురాలు' : 'Founder'}
                   </span>
                   <p className="font-bold text-forest-950 text-sm">
-                    {isTelugu ? 'బి. ఎలిజబెత్ రాణి, B.A.' : 'B. Elizabeth Rani, B.A.'}
+                    {isTelugu ? 'బి. ఎలిజబెత్ రాణి' : 'B. Elizabeth Rani'}
                   </p>
                 </div>
 

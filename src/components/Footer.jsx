@@ -58,7 +58,7 @@ export default function Footer() {
                   {t('footer.contact_info')}
                 </h4>
                 <span className="text-[11px] font-semibold text-gold-300 bg-forest-900/80 px-2.5 py-0.5 rounded-full border border-gold-400/30">
-                  {isTelugu ? 'వ్యవస్థాపకురాలు: బి. ఎలిజబెత్ రాణి, B.A.' : 'Founder: B. Elizabeth Rani, B.A.'}
+                  {isTelugu ? 'వ్యవస్థాపకురాలు: బి. ఎలిజబెత్ రాణి' : 'Founder: B. Elizabeth Rani'}
                 </span>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-forest-200">

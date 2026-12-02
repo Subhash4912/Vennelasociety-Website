@@ -182,7 +182,7 @@ export default function ElderlyCare() {
           </div>
         </div>
 
-        {/* Community Visit / Volunteer CTA */}
+        {/* Community Visit CTA */}
         <div className="bg-gradient-to-r from-forest-900 to-forest-800 rounded-3xl p-8 sm:p-12 text-white text-center space-y-6 shadow-xl">
           <HomeIcon className="w-12 h-12 text-gold-400 mx-auto" />
           <h3 className={`text-2xl sm:text-4xl font-bold text-cream-100 ${isTelugu ? 'font-telugu' : 'font-display'}`}>

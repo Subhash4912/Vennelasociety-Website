@@ -64,7 +64,7 @@ const heroSlides = [
     badgeTe: 'సౌత్ ఇండియా అవార్డ్స్ 2025',
     titleEn: 'Maksh Global Foundation South India Awards Presentation',
     titleTe: 'మాక్ష్ గ్లోబల్ ఫౌండేషన్ సౌత్ ఇండియా అవార్డ్స్ ప్రతిష్టాత్మక గౌరవం',
-    descEn: 'Founder B. Elizabeth Rani, B.A. receiving the prestigious Kamadhenu golden memento and official citation honoring humanitarian grassroots impact.',
+    descEn: 'Founder B. Elizabeth Rani receiving the prestigious Kamadhenu golden memento and official citation honoring humanitarian grassroots impact.',
     descTe: 'నిరుపేదల అభ్యున్నతికి చేసిన విశేష సేవలకు గాను కామధేను బంగారు జ్ఞాపికతో సత్కరించిన మాక్ష్ గ్లోబల్ ఫౌండేషన్.'
   },
   {
@@ -95,8 +95,8 @@ const heroSlides = [
     fallback: '/assets/images/real/vennela-founder.jpeg',
     badgeEn: 'Visionary Grassroots Leadership',
     badgeTe: 'సేవా తత్పరత & దార్శనికత',
-    titleEn: 'Founder B. Elizabeth Rani, B.A. Addressing the Gathering',
-    titleTe: 'వేదికపై ఆలోచింపజేసే సందేశాన్ని అందించిన వ్యవస్థాపకురాలు బి. ఎలిజబెత్ రాణి, B.A.',
+    titleEn: 'Founder B. Elizabeth Rani Addressing the Gathering',
+    titleTe: 'వేదికపై ఆలోచింపజేసే సందేశాన్ని అందించిన వ్యవస్థాపకురాలు బి. ఎలిజబెత్ రాణి',
     descEn: 'Sharing our frontline mission to feed the hungry, educate vulnerable children, and uplift rural families in dignity.',
     descTe: 'ఆకలి తీర్చడం, నిరుపేద పిల్లలకు విద్యనందించడం, మహిళలకు స్వయం ఉపాధి కల్పించడమే తమ జీవిత లక్ష్యమని వెల్లడి.'
   }
@@ -302,7 +302,7 @@ export default function Home() {
       category: 'awards',
       titleEn: 'Maksh Global Foundation South India Awards Presentation',
       titleTe: 'మాక్ష్ గ్లోబల్ ఫౌండేషన్ సౌత్ ఇండియా అవార్డ్స్ ప్రదానం',
-      descEn: 'Founder B. Elizabeth Rani, B.A. receiving the Kamadhenu golden memento honoring dedicated humanitarian service in Andhra Pradesh.',
+      descEn: 'Founder B. Elizabeth Rani receiving the Kamadhenu golden memento honoring dedicated humanitarian service in Andhra Pradesh.',
       descTe: 'ఆంధ్రప్రదేశ్‌లో నిరుపేదల అభ్యున్నతికి చేసిన విశేష సేవలకు గాను కామధేను బంగారు జ్ఞాపికతో సత్కారం.'
     },
     {
@@ -322,8 +322,8 @@ export default function Home() {
       category: 'women',
       titleEn: 'Women Self-Help Group Leadership Assembly',
       titleTe: 'మహిళా స్వయం సహాయక సంఘాల సమావేశం',
-      descEn: 'Founder B. Elizabeth Rani, B.A. and village women leaders holding micro-enterprise and savings coordination meeting.',
-      descTe: 'బి. ఎలిజబెత్ రాణి, B.A. గారు మరియు గ్రామీణ మహిళా సంఘాల నాయకురాళ్ళు నిర్వహించిన పొదుపు సంఘాల సమీక్ష.'
+      descEn: 'Founder B. Elizabeth Rani and village women leaders holding micro-enterprise and savings coordination meeting.',
+      descTe: 'బి. ఎలిజబెత్ రాణి గారు మరియు గ్రామీణ మహిళా సంఘాల నాయకురాళ్ళు నిర్వహించిన పొదుపు సంఘాల సమీక్ష.'
     },
     {
       id: 4,
@@ -332,7 +332,7 @@ export default function Home() {
       category: 'elderly',
       titleEn: 'Loving Senior Citizen Pension Assistance',
       titleTe: 'వృద్ధాప్య పింఛన్ & సంక్షేమ సహాయం',
-      descEn: 'Founder B. Elizabeth Rani, B.A. sitting with senior village grandmother on charpoy reviewing pension documentation.',
+      descEn: 'Founder B. Elizabeth Rani sitting with senior village grandmother on charpoy reviewing pension documentation.',
       descTe: 'వృద్ధురాలిని కలిసి ఆప్యాయంగా యోగక్షేమాలు తెలుసుకుంటూ ప్రభుత్వ పింఛన్ దరఖాస్తును నమోదు చేస్తున్న దృశ్యం.'
     },
     {
@@ -342,7 +342,7 @@ export default function Home() {
       category: 'education',
       titleEn: 'Village Stone Bench Open Study Circle in Gudipadu',
       titleTe: 'గుడిపాడు గ్రామంలో రాతి బల్లపై పిల్లల అభ్యాసం',
-      descEn: 'Rural students practicing handwriting and reading during community volunteer tutoring in Gudipadu village.',
+      descEn: 'Rural students practicing handwriting and reading during evening study circle tutoring in Gudipadu village.',
       descTe: 'గ్రామ ప్రాంగణంలో రాతి బల్లపై కూర్చొని అక్షరాభ్యాసం మరియు చదువు నేర్చుకుంటున్న గ్రామీణ బాలలు.'
     },
     {
@@ -412,7 +412,7 @@ export default function Home() {
       category: 'elderly',
       titleEn: 'Doorstep Senior Welfare Listening Session',
       titleTe: 'ఇంటి గుమ్మం వద్ద వృద్ధుల సమస్యల వినతి',
-      descEn: 'Founder B. Elizabeth Rani, B.A. sitting on porch steps with village grandmother checking medical and social welfare needs.',
+      descEn: 'Founder B. Elizabeth Rani sitting on porch steps with village grandmother checking medical and social welfare needs.',
       descTe: 'గ్రామంలోని ఇంటి మెట్లపై కూర్చుని వృద్ధురాలి ఆరోగ్య మరియు పింఛన్ సమస్యలను నమోదు చేస్తున్న దృశ్యం.'
     }
   ];
@@ -431,7 +431,7 @@ export default function Home() {
           - Maximum image brightness & clarity with full photograph visibility (zero people cut)
       ======================================================== */}
       <section
-        className="relative w-full h-[65vh] min-h-[460px] max-h-[620px] sm:h-[88vh] lg:h-[90vh] sm:min-h-[580px] sm:max-h-[920px] overflow-hidden bg-forest-950 text-white select-none"
+        className="relative w-full pt-[106px] sm:pt-0 sm:h-[88vh] lg:h-[90vh] sm:min-h-[580px] sm:max-h-[920px] overflow-hidden bg-forest-950 text-white select-none"
         onMouseEnter={() => setIsHeroHovered(true)}
         onMouseLeave={() => setIsHeroHovered(false)}
         onTouchStart={handleTouchStart}
@@ -439,15 +439,17 @@ export default function Home() {
         onTouchEnd={handleTouchEnd}
       >
         {/* Luxury Top Animated 4-Second Progress Bar (GSAP-driven like charity: water & UNICEF) */}
-        <div className="absolute top-0 inset-x-0 h-1 bg-white/10 z-30 pointer-events-none">
+        <div className="absolute top-[106px] sm:top-0 inset-x-0 h-1 bg-white/10 z-30 pointer-events-none">
           <div
             ref={progressBarRef}
             className="h-full bg-gradient-to-r from-gold-400 via-amber-300 to-gold-500 w-full origin-left"
           />
         </div>
 
-        {/* Rotating Background Images: GSAP Animated Crossfade & Full Mobile Image Presentation */}
-        <div className="absolute inset-0 z-0 overflow-hidden">
+        {/* Rotating Background Images:
+            - Mobile (<sm): Full-width 3:2 stage positioned cleanly below fixed header so 100% of every photo shows with zero cropping or header overlap
+            - Desktop (sm+): Full-bleed absolute background filling the entire 88vh/90vh hero */}
+        <div className="relative w-full aspect-[3/2] sm:aspect-auto sm:absolute sm:inset-0 z-0 overflow-hidden bg-forest-950">
           {heroSlides.map((slide, index) => {
             const isActive = index === currentHeroSlide;
             return (
@@ -458,32 +460,30 @@ export default function Home() {
                   isActive ? 'opacity-100 z-10' : 'opacity-0 z-0 pointer-events-none'
                 }`}
               >
-                {/* Ambient blurred backdrop on mobile: radiant warm glow filling full screen with zero black bars */}
+                {/* Ambient blurred backdrop on mobile for panoramic wide slides (e.g. 2.22:1 court rally) */}
                 <SafeImage
                   src={slide.image}
                   fallback={slide.fallback}
                   alt=""
                   aria-hidden="true"
-                  className="sm:hidden absolute inset-0 w-full h-full object-cover blur-2xl opacity-60 scale-110 pointer-events-none filter brightness-125 saturate-125"
+                  className="sm:hidden absolute inset-0 w-full h-full object-cover blur-xl opacity-65 scale-110 pointer-events-none filter brightness-125 saturate-125"
                   loading={index === 0 ? 'eager' : 'lazy'}
                 />
 
-                {/* Full Photograph: on mobile, h-[58%] object-contain object-top renders 100% of the image edge-to-edge so ALL people from left to right are completely visible with ZERO cropping */}
-                <div className="relative z-10 w-full h-[58%] sm:h-full flex items-start justify-center pt-1 sm:pt-0">
-                  <SafeImage
-                    src={slide.image}
-                    fallback={slide.fallback}
-                    alt={isTelugu ? slide.titleTe : slide.titleEn}
-                    className="w-full h-full object-contain sm:object-cover sm:object-top filter brightness-[1.18] contrast-[1.05] saturate-[1.10] drop-shadow-2xl"
-                    loading={index === 0 ? 'eager' : 'lazy'}
-                  />
-                </div>
+                {/* Full Photograph: renders 100% of the image width on mobile so ALL people from left to right are completely visible */}
+                <SafeImage
+                  src={slide.image}
+                  fallback={slide.fallback}
+                  alt={isTelugu ? slide.titleTe : slide.titleEn}
+                  className="relative z-10 w-full h-full object-contain sm:object-cover sm:object-top filter brightness-[1.16] contrast-[1.04] saturate-[1.08]"
+                  loading={index === 0 ? 'eager' : 'lazy'}
+                />
               </div>
             );
           })}
 
-          {/* Gentle gradient on mobile blending photo into dark forest background for title & CTA */}
-          <div className="absolute inset-x-0 bottom-0 h-44 sm:h-28 bg-gradient-to-t from-forest-950 via-forest-950/85 sm:via-black/10 to-transparent pointer-events-none z-10" />
+          {/* Gentle bottom scrim blending photo into text area */}
+          <div className="absolute inset-x-0 bottom-0 h-12 sm:h-32 bg-gradient-to-t from-forest-950 sm:from-black/50 via-forest-950/40 sm:via-black/15 to-transparent pointer-events-none z-10" />
         </div>
 
         {/* Glassmorphic Left & Right Navigation Arrows (Hidden on mobile to keep photos 100% full) */}
@@ -504,8 +504,8 @@ export default function Home() {
           <ChevronRight className="w-5 h-5 sm:w-7 sm:h-7" />
         </button>
 
-        {/* Static Foreground Content: Clean, lightweight & bottom-anchored */}
-        <div className="relative z-20 max-w-3xl space-y-2 sm:space-y-3 h-full flex flex-col justify-end pb-8 sm:pb-14 lg:pb-16 px-4 sm:px-8 lg:px-16 pointer-events-auto">
+        {/* Static Foreground Content: Cleanly below photo on mobile, bottom-anchored overlay on desktop */}
+        <div className="relative z-20 max-w-3xl space-y-2.5 sm:space-y-3 sm:h-full flex flex-col justify-end pt-2 pb-10 sm:pt-0 sm:pb-14 lg:pb-16 px-4 sm:px-8 lg:px-16 pointer-events-auto bg-forest-950 sm:bg-transparent">
           {/* Current Milestone Title (Clean, prominent & animated with GSAP) */}
           <h1
             ref={slideTitleRef}
@@ -514,13 +514,13 @@ export default function Home() {
             {isTelugu ? heroSlides[currentHeroSlide].titleTe : heroSlides[currentHeroSlide].titleEn}
           </h1>
 
-          {/* Short Description (Hidden on mobile hero overlay to maximize photo visibility) */}
+          {/* Short Description (Hidden on mobile hero to keep hero compact above the fold) */}
           <p className="hidden sm:block text-xs sm:text-base text-cream-200/95 max-w-2xl leading-relaxed drop-shadow-md font-body line-clamp-2">
             {isTelugu ? heroSlides[currentHeroSlide].descTe : heroSlides[currentHeroSlide].descEn}
           </p>
 
           {/* Action Buttons: High-contrast, bright, tactile & sleek */}
-          <div ref={heroActionsRef} className="flex items-center gap-2.5 sm:gap-3.5 pt-0.5 sm:pt-1">
+          <div ref={heroActionsRef} className="flex flex-wrap items-center gap-2.5 sm:gap-3.5 pt-0.5 sm:pt-1">
             <Link
               to="/contact"
               className="btn-press inline-flex items-center gap-1.5 sm:gap-2 px-5 py-2.5 sm:px-8 sm:py-3.5 rounded-full bg-gradient-to-r from-amber-400 via-gold-400 to-amber-500 hover:from-amber-300 hover:to-gold-400 text-forest-950 font-black text-xs sm:text-base shadow-xl shadow-amber-500/35 hover:scale-105 transition-all cursor-pointer"
@@ -731,7 +731,7 @@ export default function Home() {
                     <SafeImage
                       src="/assets/images/logo/vennela-founder.jpeg"
                       fallback="/assets/images/real/vennela-founder.jpeg"
-                      alt="B. Elizabeth Rani, B.A., Founder of Vennela Rural & Urban Development Society, Adoni & Best Leadership Awardee"
+                      alt="B. Elizabeth Rani, Founder of Vennela Rural & Urban Development Society, Adoni & Best Leadership Awardee"
                       className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700 filter brightness-[1.10] contrast-[1.03]"
                       loading="lazy"
                     />
@@ -752,7 +752,7 @@ export default function Home() {
                         {t('founder.role')}
                       </span>
                       <h3 className="text-2xl sm:text-3xl font-bold font-display text-white drop-shadow-md">
-                        {isTelugu ? 'శ్రీమతి బి. ఎలిజబెత్ రాణి, B.A.' : 'B. Elizabeth Rani, B.A.'}
+                        {isTelugu ? 'శ్రీమతి బి. ఎలిజబెత్ రాణి' : 'B. Elizabeth Rani'}
                       </h3>
                       <p className="text-xs sm:text-sm text-gold-200 mt-1 font-medium">
                         {isTelugu ? 'వ్యవస్థాపకురాలు & సామాజిక నాయకురాలు • ఆంధ్రప్రదేశ్' : 'Founder & Grassroots Social Worker • Andhra Pradesh'}
@@ -1065,7 +1065,7 @@ export default function Home() {
           <p className="text-base sm:text-xl text-forest-200 max-w-2xl mx-auto leading-relaxed">
             {isTelugu
               ? 'కర్నూలు జిల్లా మరియు పరిసర గ్రామీణ ప్రాంతాలలో నిరుపేదల సంక్షేమం, పిల్లల విద్య, అన్నదానం మరియు మహిళా సాధికారత కార్యక్రమాలలో మాతో కలిసి పనిచేయడానికి సంప్రదించండి.'
-              : 'Join hands with Vennela Rural & Urban Development Society in Adoni and Kurnool district. Reach out to collaborate, volunteer, or seek support for community initiatives.'}
+              : 'Join hands with Vennela Rural & Urban Development Society in Adoni and Kurnool district. Reach out to collaborate or connect with our team for community initiatives.'}
           </p>
 
           {/* Call to Action Buttons */}

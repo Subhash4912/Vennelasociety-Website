@@ -10,10 +10,10 @@ const ROUTE_SEO = {
     descTe: 'వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని - ఆంధ్రప్రదేశ్‌లో బాలల విద్య, అన్నదానం, వృద్ధుల ఆశ్రయం, మహిళల కుట్టు శిక్షణ మరియు గ్రామీణ వికాసానికి అంకితమైన సేవా సంస్థ.'
   },
   '/about': {
-    titleEn: 'About Us & Founder B. Elizabeth Rani, B.A. | Vennela Rural & Urban Development Society, Adoni',
-    titleTe: 'మా గురించి & వ్యవస్థాపకురాలు బి. ఎలిజబెత్ రాణి, B.A. | వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని',
-    descEn: 'Learn about Founder B. Elizabeth Rani, B.A., the mission, values, and grassroots dedication of Vennela Rural & Urban Development Society in transforming Adoni and Andhra Pradesh.',
-    descTe: 'వ్యవస్థాపకురాలు బి. ఎలిజబెత్ రాణి, B.A. గారి ప్రస్థానం, సేవా దృక్పథం మరియు వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని లక్ష్యాలు.'
+    titleEn: 'About Us & Founder B. Elizabeth Rani | Vennela Rural & Urban Development Society, Adoni',
+    titleTe: 'మా గురించి & వ్యవస్థాపకురాలు బి. ఎలిజబెత్ రాణి | వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని',
+    descEn: 'Learn about Founder B. Elizabeth Rani, the mission, values, and grassroots dedication of Vennela Rural & Urban Development Society in transforming Adoni and Andhra Pradesh.',
+    descTe: 'వ్యవస్థాపకురాలు బి. ఎలిజబెత్ రాణి గారి ప్రస్థానం, సేవా దృక్పథం మరియు వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని లక్ష్యాలు.'
   },
   '/programs': {
     titleEn: 'Our Programs & Initiatives | Vennela Rural & Urban Development Society, Adoni',
@@ -60,7 +60,7 @@ const ROUTE_SEO = {
   '/contact': {
     titleEn: 'Contact Us | Vennela Rural & Urban Development Society, Adoni',
     titleTe: 'మమ్మల్ని సంప్రదించండి | వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని',
-    descEn: 'Get in touch with Vennela Rural & Urban Development Society, Adoni for volunteering, collaboration, or community visits in Andhra Pradesh.',
+    descEn: 'Get in touch with Vennela Rural & Urban Development Society, Adoni for community outreach, collaboration, or center visits in Andhra Pradesh.',
     descTe: 'వెన్నెల రూరల్ & అర్బన్ డెవలప్‌మెంట్ సొసైటీ, ఆదోని కార్యాలయం చిరునామా, ఫోన్ నంబర్ మరియు సంప్రదింపు వివరాలు.'
   }
 };
